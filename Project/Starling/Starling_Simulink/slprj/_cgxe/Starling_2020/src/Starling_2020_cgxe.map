@@ -1,0 +1,1263 @@
+ Starling_2020_cgxe
+
+ Timestamp is 65d3f643 (Tue Feb 20 01:45:55 2024)
+
+ Preferred load address is 0000000180000000
+
+ Start         Length     Name                   Class
+ 0001:00000000 0000c6f0H .text$mn                CODE
+ 0001:0000c6f0 00000036H .text$mn$00             CODE
+ 0001:0000c726 00000092H .text$x                 CODE
+ 0002:00000000 00000318H .idata$5                DATA
+ 0002:00000318 00000038H .00cfg                  DATA
+ 0002:00000350 00000008H .CRT$XCA                DATA
+ 0002:00000358 00000008H .CRT$XCZ                DATA
+ 0002:00000360 00000008H .CRT$XIA                DATA
+ 0002:00000368 00000008H .CRT$XIZ                DATA
+ 0002:00000370 00000008H .CRT$XPA                DATA
+ 0002:00000378 00000008H .CRT$XPZ                DATA
+ 0002:00000380 00000008H .CRT$XTA                DATA
+ 0002:00000388 00000008H .CRT$XTZ                DATA
+ 0002:00000390 00000000H .gehcont$y              DATA
+ 0002:00000390 00000000H .gfids$y                DATA
+ 0002:00000390 000002f0H .rdata                  DATA
+ 0002:00000680 00000080H .rdata$CastGuardVftablesA DATA
+ 0002:00000700 00000080H .rdata$CastGuardVftablesC DATA
+ 0002:00000780 00000144H .rdata$voltmd           DATA
+ 0002:000008c4 0000027cH .rdata$zzzdbg           DATA
+ 0002:00000b40 00000008H .rtc$IAA                DATA
+ 0002:00000b48 00000008H .rtc$IZZ                DATA
+ 0002:00000b50 00000008H .rtc$TAA                DATA
+ 0002:00000b58 00000008H .rtc$TZZ                DATA
+ 0002:00000b60 00000860H .xdata                  DATA
+ 0002:000013c0 0000007cH .edata                  DATA
+ 0002:0000143c 000000c8H .idata$2                DATA
+ 0002:00001504 00000014H .idata$3                DATA
+ 0002:00001518 00000318H .idata$4                DATA
+ 0002:00001830 00000814H .idata$6                DATA
+ 0003:00000000 00002a80H .data                   DATA
+ 0003:00002a80 00000620H .bss                    DATA
+ 0004:00000000 00000a14H .pdata                  DATA
+
+  Address         Publics by Value              Rva+Base               Lib:Object
+
+ 0000:00000000       __AbsoluteZero             0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_count   0000000000000000     <absolute>
+ 0000:00000000       ___safe_se_handler_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table   0000000000000000     <absolute>
+ 0000:00000000       __arm64x_extra_rfe_table_size 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_native_entrypoint 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata 0000000000000000     <absolute>
+ 0000:00000000       __arm64x_redirection_metadata_count 0000000000000000     <absolute>
+ 0000:00000000       __dynamic_value_reloc_table 0000000000000000     <absolute>
+ 0000:00000000       __enclave_config           0000000000000000     <absolute>
+ 0000:00000000       __guard_check_icall_a64n_fptr 0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_eh_cont_table      0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_count         0000000000000000     <absolute>
+ 0000:00000000       __guard_fids_table         0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_count          0000000000000000     <absolute>
+ 0000:00000000       __guard_iat_table          0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_count      0000000000000000     <absolute>
+ 0000:00000000       __guard_longjmp_table      0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_delayload_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat     0000000000000000     <absolute>
+ 0000:00000000       __hybrid_auxiliary_iat_copy 0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map          0000000000000000     <absolute>
+ 0000:00000000       __hybrid_code_map_count    0000000000000000     <absolute>
+ 0000:00000000       __hybrid_image_info_bitfield 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points 0000000000000000     <absolute>
+ 0000:00000000       __x64_code_ranges_to_entry_points_count 0000000000000000     <absolute>
+ 0000:00000100       __guard_flags              0000000000000100     <absolute>
+ 0000:00000000       __ImageBase                0000000180000000     <linker-defined>
+ 0001:00000000       mexfilerequiredapiversion  0000000180001000 f   c_mexapi_version.obj
+ 0001:00000030       cgxe_Starling_2020_method_dispatcher 0000000180001030 f   Starling_2020_cgxe.obj
+ 0001:000000d0       method_dispatcher_oWimVkY7aqghsjjpPwpaX 00000001800010d0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00002180       cgxe_oWimVkY7aqghsjjpPwpaX_BuildInfoUpdate 0000000180003180 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00002310       cgxe_oWimVkY7aqghsjjpPwpaX_fallback_info 0000000180003310 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000023b0       mexFunction                00000001800033b0 f   Starling_2020_cgxe_registry.obj
+ 0001:00004220       _ssSetInputPortDirectFeedThroughFcn 0000000180005220 f   Starling_2020_cgxe_registry.obj
+ 0001:00004390       _ssSetRWorkValueFcn        0000000180005390 f   Starling_2020_cgxe_registry.obj
+ 0001:00004410       _ssGetRWorkValueFcn        0000000180005410 f   Starling_2020_cgxe_registry.obj
+ 0001:00004480       _ssSetIWorkValueFcn        0000000180005480 f   Starling_2020_cgxe_registry.obj
+ 0001:00004500       _ssGetIWorkValueFcn        0000000180005500 f   Starling_2020_cgxe_registry.obj
+ 0001:00004570       _ssSetPWorkValueFcn        0000000180005570 f   Starling_2020_cgxe_registry.obj
+ 0001:000045f0       _ssGetPWorkValueFcn        00000001800055f0 f   Starling_2020_cgxe_registry.obj
+ 0001:00004660       _ssGetInputPortSignalFcn   0000000180005660 f   Starling_2020_cgxe_registry.obj
+ 0001:000049f0       _ssGetInputPortBufferDstPortFcn 00000001800059f0 f   Starling_2020_cgxe_registry.obj
+ 0001:00004a70       _ssGetInputPortSignalPtrsFcn 0000000180005a70 f   Starling_2020_cgxe_registry.obj
+ 0001:00004e00       ssGetParameterTuningCompliance 0000000180005e00 f   Starling_2020_cgxe_registry.obj
+ 0001:00004e70       _ssReadInputStringFcn      0000000180005e70 f   Starling_2020_cgxe_registry.obj
+ 0001:00004ee0       ssGetDTypeIdFromMxArray    0000000180005ee0 f   Starling_2020_cgxe_registry.obj
+ 0001:00005000       ssWriteRTWMx2dMatParam     0000000180006000 f   Starling_2020_cgxe_registry.obj
+ 0001:00005090       ssWriteRTWMxVectParam      0000000180006090 f   Starling_2020_cgxe_registry.obj
+ 0001:00005110       ssWriteRTWParameters       0000000180006110 f   Starling_2020_cgxe_registry.obj
+ 0001:000056d0       ssWriteRTWParamSettings    00000001800066d0 f   Starling_2020_cgxe_registry.obj
+ 0001:00005dc0       ssWriteRTWStr              0000000180006dc0 f   Starling_2020_cgxe_registry.obj
+ 0001:00005e20       ssWriteRTWWorkVect         0000000180006e20 f   Starling_2020_cgxe_registry.obj
+ 0001:00006380       ssWarning                  0000000180007380 f   Starling_2020_cgxe_registry.obj
+ 0001:00006470       ssGetRootSS                0000000180007470 f   Starling_2020_cgxe_registry.obj
+ 0001:00006530       ssGetParentSS              0000000180007530 f   Starling_2020_cgxe_registry.obj
+ 0001:000065f0       ssWriteRTWNameValuePair    00000001800075f0 f   Starling_2020_cgxe_registry.obj
+ 0001:00006af0       _ssSetInputPortMatrixDimensions 0000000180007af0 f   Starling_2020_cgxe_registry.obj
+ 0001:00006c40       _ssSetOutputPortMatrixDimensions 0000000180007c40 f   Starling_2020_cgxe_registry.obj
+ 0001:00006d90       _ssSetInputPortVectorDimension 0000000180007d90 f   Starling_2020_cgxe_registry.obj
+ 0001:00006e40       _ssSetOutputPortVectorDimension 0000000180007e40 f   Starling_2020_cgxe_registry.obj
+ 0001:00006ef0       ssIsRunTimeParamTunable    0000000180007ef0 f   Starling_2020_cgxe_registry.obj
+ 0001:00006f60       ssGetSFuncBlockHandle      0000000180007f60 f   Starling_2020_cgxe_registry.obj
+ 0001:00006fd0       _ssGetCallSystemNumFcnCallDestinations 0000000180007fd0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007040       _ssGetCurrentInputPortWidth 0000000180008040 f   Starling_2020_cgxe_registry.obj
+ 0001:00007180       _ssGetCurrentOutputPortWidth 0000000180008180 f   Starling_2020_cgxe_registry.obj
+ 0001:000072c0       ssGetIsZeroCrossControlDisabled 00000001800082c0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007330       ssSetIsInputPortUsedForContZcSignal 0000000180008330 f   Starling_2020_cgxe_registry.obj
+ 0001:000073a0       ssSetZcSignalIsZcElementDisc 00000001800083a0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007450       ssSetZcSignalName          0000000180008450 f   Starling_2020_cgxe_registry.obj
+ 0001:000074c0       ssSetZcSignalWidth         00000001800084c0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007530       ssSetZcSignalZcEventType   0000000180008530 f   Starling_2020_cgxe_registry.obj
+ 0001:000075a0       ssSetZcSignalType          00000001800085a0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007610       ssSetZcSignalZcTol         0000000180008610 f   Starling_2020_cgxe_registry.obj
+ 0001:00007680       ssSetZcSignalNeedsEventNotification 0000000180008680 f   Starling_2020_cgxe_registry.obj
+ 0001:000076f0       ssCreateAndAddZcSignalInfo 00000001800086f0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007760       ssCloneAndAddZcSignalInfo  0000000180008760 f   Starling_2020_cgxe_registry.obj
+ 0001:000077d0       ssGetNumZcSignals          00000001800087d0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007840       ssGetZcSignalVector        0000000180008840 f   Starling_2020_cgxe_registry.obj
+ 0001:000078b0       ssGetZcSignalName          00000001800088b0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007920       ssGetZcSignalWidth         0000000180008920 f   Starling_2020_cgxe_registry.obj
+ 0001:00007990       ssGetZcSignalZcEventType   0000000180008990 f   Starling_2020_cgxe_registry.obj
+ 0001:00007a00       ssGetZcSignalZcEvents      0000000180008a00 f   Starling_2020_cgxe_registry.obj
+ 0001:00007a70       ssGetZcSignalType          0000000180008a70 f   Starling_2020_cgxe_registry.obj
+ 0001:00007ae0       ssGetZcSignalZcTol         0000000180008ae0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007b60       ssGetZcSignalNeedsEventNotification 0000000180008b60 f   Starling_2020_cgxe_registry.obj
+ 0001:00007bd0       ssGetZcSignalIsZcElementDisc 0000000180008bd0 f   Starling_2020_cgxe_registry.obj
+ 0001:00007c70       ssGetIsInputPortElementContinuous 0000000180008c70 f   Starling_2020_cgxe_registry.obj
+ 0001:00007d10       _ssGetAbsTol               0000000180008d10 f   Starling_2020_cgxe_registry.obj
+ 0001:00007d80       _ssSetStateAbsTol          0000000180008d80 f   Starling_2020_cgxe_registry.obj
+ 0001:00007e60       _ssSetInputPortReusableFcn 0000000180008e60 f   Starling_2020_cgxe_registry.obj
+ 0001:00007f60       _ssSetOutputPortReusableFcn 0000000180008f60 f   Starling_2020_cgxe_registry.obj
+ 0001:00008060       _ssSetSymbolicDimsSupport  0000000180009060 f   Starling_2020_cgxe_registry.obj
+ 0001:000080d0       _ssRegisterSymbolicDimsExpr 00000001800090d0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008150       _ssRegisterSymbolicDimsMATLABExpr 0000000180009150 f   Starling_2020_cgxe_registry.obj
+ 0001:000081e0       _ssRegisterSymbolicDims    00000001800091e0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008280       _ssRegisterSymbolicDimsString 0000000180009280 f   Starling_2020_cgxe_registry.obj
+ 0001:00008300       _ssRegisterSymbolicDimsIntValue 0000000180009300 f   Starling_2020_cgxe_registry.obj
+ 0001:00008370       _ssRegisterSymbolicEqualRelation 0000000180009370 f   Starling_2020_cgxe_registry.obj
+ 0001:000083e0       _ssRegisterSymbolicEqualValue 00000001800093e0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008450       _ssAmendLeadingSymbolicDims 0000000180009450 f   Starling_2020_cgxe_registry.obj
+ 0001:000084d0       _ssAmendTrailingSymbolicDims 00000001800094d0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008550       _ssRegisterSymbolicDimsPlus 0000000180009550 f   Starling_2020_cgxe_registry.obj
+ 0001:000085d0       _ssRegisterSymbolicDimsMinus 00000001800095d0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008650       _ssRegisterSymbolicDimsMultiply 0000000180009650 f   Starling_2020_cgxe_registry.obj
+ 0001:000086d0       _ssRegisterSymbolicDimsDivide 00000001800096d0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008750       _ssGetNumSymbolicDims      0000000180009750 f   Starling_2020_cgxe_registry.obj
+ 0001:000087c0       _ssGetSymbolicDim          00000001800097c0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008840       _ssSetInputPortSymbolicDimsId 0000000180009840 f   Starling_2020_cgxe_registry.obj
+ 0001:000088b0       _ssGetCompInputPortSymbolicDimsId 00000001800098b0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008920       _ssSetCompInputPortSymbolicDimsId 0000000180009920 f   Starling_2020_cgxe_registry.obj
+ 0001:00008990       _ssSetOutputPortSymbolicDimsId 0000000180009990 f   Starling_2020_cgxe_registry.obj
+ 0001:00008a00       _ssGetCompOutputPortSymbolicDimsId 0000000180009a00 f   Starling_2020_cgxe_registry.obj
+ 0001:00008a70       _ssSetCompOutputPortSymbolicDimsId 0000000180009a70 f   Starling_2020_cgxe_registry.obj
+ 0001:00008ae0       _ssGetDWorkSymbolicDimsId  0000000180009ae0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008b50       _ssSetDWorkSymbolicDimsId  0000000180009b50 f   Starling_2020_cgxe_registry.obj
+ 0001:00008bc0       _ssGetCompDWorkSymbolicDimsId 0000000180009bc0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008c30       _ssSetCompDWorkSymbolicDimsId 0000000180009c30 f   Starling_2020_cgxe_registry.obj
+ 0001:00008ca0       _ssCreateSLCGStringBuffer  0000000180009ca0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008d10       _ssAddToSLCGStringBuffer   0000000180009d10 f   Starling_2020_cgxe_registry.obj
+ 0001:00008d80       _ssGetPointerContainedData 0000000180009d80 f   Starling_2020_cgxe_registry.obj
+ 0001:00008e10       _ssGetPointerContainedDataWidth 0000000180009e10 f   Starling_2020_cgxe_registry.obj
+ 0001:00008ea0       _ssRegisterDynamicArrayDataTypeFcn 0000000180009ea0 f   Starling_2020_cgxe_registry.obj
+ 0001:00008f40       _ssGetDynamicArrayContainedDataCurrentWidthFcn 0000000180009f40 f   Starling_2020_cgxe_registry.obj
+ 0001:00009010       _ssGetDynamicArrayContainedDataFcn 000000018000a010 f   Starling_2020_cgxe_registry.obj
+ 0001:000090e0       _ssGetInputPortDynamicArrayDataFcn 000000018000a0e0 f   Starling_2020_cgxe_registry.obj
+ 0001:000091a0       _ssGetOutputPortDynamicArrayDataFcn 000000018000a1a0 f   Starling_2020_cgxe_registry.obj
+ 0001:00009260       _ssGetInputPortDynamicArrayContainedDataFcn 000000018000a260 f   Starling_2020_cgxe_registry.obj
+ 0001:00009320       _ssGetOutputPortDynamicArrayContainedDataFcn 000000018000a320 f   Starling_2020_cgxe_registry.obj
+ 0001:000093e0       _ssGetDynamicArrayDWorkContainedDataFcn 000000018000a3e0 f   Starling_2020_cgxe_registry.obj
+ 0001:0000aed0       __local_stdio_printf_options 000000018000bed0 f i Starling_2020_cgxe_registry.obj
+ 0001:0000aee0       _vsnprintf_l               000000018000bee0 f i Starling_2020_cgxe_registry.obj
+ 0001:0000af60       _vsprintf_l                000000018000bf60 f i Starling_2020_cgxe_registry.obj
+ 0001:0000afb0       sprintf                    000000018000bfb0 f i Starling_2020_cgxe_registry.obj
+ 0001:0000afff       mxSetCell_800              000000018000bfff f   libmx:libmx.dll
+ 0001:0000b005       mxSetFieldByNumber_800     000000018000c005 f   libmx:libmx.dll
+ 0001:0000b00b       mxCreateString_800         000000018000c00b f   libmx:libmx.dll
+ 0001:0000b011       mxCreateCellMatrix_800     000000018000c011 f   libmx:libmx.dll
+ 0001:0000b017       mxCreateStructMatrix_800   000000018000c017 f   libmx:libmx.dll
+ 0001:0000b01d       mxCalloc_800               000000018000c01d f   libmx:libmx.dll
+ 0001:0000b023       mxGetM_800                 000000018000c023 f   libmx:libmx.dll
+ 0001:0000b029       mxGetClassID_800           000000018000c029 f   libmx:libmx.dll
+ 0001:0000b02f       mxGetData_800              000000018000c02f f   libmx:libmx.dll
+ 0001:0000b035       mxIsNumeric_800            000000018000c035 f   libmx:libmx.dll
+ 0001:0000b03b       mxIsChar_800               000000018000c03b f   libmx:libmx.dll
+ 0001:0000b041       mxIsComplex_800            000000018000c041 f   libmx:libmx.dll
+ 0001:0000b047       mxGetN_800                 000000018000c047 f   libmx:libmx.dll
+ 0001:0000b04d       mxGetPr_800                000000018000c04d f   libmx:libmx.dll
+ 0001:0000b053       mxSetField_800             000000018000c053 f   libmx:libmx.dll
+ 0001:0000b059       mxCreateNumericMatrix_800  000000018000c059 f   libmx:libmx.dll
+ 0001:0000b05f       mxCreateDoubleMatrix_800   000000018000c05f f   libmx:libmx.dll
+ 0001:0000b065       mxCreateDoubleScalar_800   000000018000c065 f   libmx:libmx.dll
+ 0001:0000b06b       mxGetString_800            000000018000c06b f   libmx:libmx.dll
+ 0001:0000b071       mexWarnMsgTxt_800          000000018000c071 f   libmex:libmex.dll
+ 0001:0000b077       mexPrintf_800              000000018000c077 f   libmex:libmex.dll
+ 0001:0000b07d       mexCallMATLAB_800          000000018000c07d f   libmex:libmex.dll
+ 0001:0000b083       mexUnlock_800              000000018000c083 f   libmex:libmex.dll
+ 0001:0000b089       mexIsLocked_800            000000018000c089 f   libmex:libmex.dll
+ 0001:0000b08f       emlrtAlias                 000000018000c08f f   libemlrt:libemlrt.dll
+ 0001:0000b095       emlrtAssign                000000018000c095 f   libemlrt:libemlrt.dll
+ 0001:0000b09b       emlrtCreateStructMatrix    000000018000c09b f   libemlrt:libemlrt.dll
+ 0001:0000b0a1       emlrtGetFieldR2017b        000000018000c0a1 f   libemlrt:libemlrt.dll
+ 0001:0000b0a7       emlrtSetFieldR2017b        000000018000c0a7 f   libemlrt:libemlrt.dll
+ 0001:0000b0ad       emlrtCreateCellMatrix      000000018000c0ad f   libemlrt:libemlrt.dll
+ 0001:0000b0b3       emlrtSetCell               000000018000c0b3 f   libemlrt:libemlrt.dll
+ 0001:0000b0b9       emlrtGetCell               000000018000c0b9 f   libemlrt:libemlrt.dll
+ 0001:0000b0bf       emlrtCreateNumericMatrix   000000018000c0bf f   libemlrt:libemlrt.dll
+ 0001:0000b0c5       emlrtCreateLogicalScalar   000000018000c0c5 f   libemlrt:libemlrt.dll
+ 0001:0000b0cb       emlrtCreateCharArray       000000018000c0cb f   libemlrt:libemlrt.dll
+ 0001:0000b0d1       emlrtDestroyArray          000000018000c0d1 f   libemlrt:libemlrt.dll
+ 0001:0000b0d7       emlrtCallMATLABR2012b      000000018000c0d7 f   libemlrt:libemlrt.dll
+ 0001:0000b0dd       emlrtInitCharArrayR2013a   000000018000c0dd f   libemlrt:libemlrt.dll
+ 0001:0000b0e3       emlrtCheckBuiltInR2012b    000000018000c0e3 f   libemlrt:libemlrt.dll
+ 0001:0000b0e9       emlrtCheckStructR2012b     000000018000c0e9 f   libemlrt:libemlrt.dll
+ 0001:0000b0ef       emlrtMxGetData             000000018000c0ef f   libemlrt:libemlrt.dll
+ 0001:0000b0f5       emlrtMxGetLogicals         000000018000c0f5 f   libemlrt:libemlrt.dll
+ 0001:0000b0fb       cgxertGetInputPortSignal   000000018000c0fb f   libmwcgxert:libmwcgxert.dll
+ 0001:0000b101       cgxertGetRuntimeInstance   000000018000c101 f   libmwcgxert:libmwcgxert.dll
+ 0001:0000b107       cgxertSetRuntimeInstance   000000018000c107 f   libmwcgxert:libmwcgxert.dll
+ 0001:0000b10d       cgxertGetEMLRTCtx          000000018000c10d f   libmwcgxert:libmwcgxert.dll
+ 0001:0000b113       cgxertSetGcb               000000018000c113 f   libmwcgxert:libmwcgxert.dll
+ 0001:0000b119       cgxertRestoreGcb           000000018000c119 f   libmwcgxert:libmwcgxert.dll
+ 0001:0000b120       __GSHandlerCheck           000000018000c120 f   MSVCRT:gshandler.obj
+ 0001:0000b140       __GSHandlerCheckCommon     000000018000c140 f   MSVCRT:gshandler.obj
+ 0001:0000b1b0       __security_check_cookie    000000018000c1b0 f   MSVCRT:amdsecgs.obj
+ 0001:0000b1d0       __raise_securityfailure    000000018000c1d0 f   MSVCRT:gs_report.obj
+ 0001:0000b204       __report_gsfailure         000000018000c204 f   MSVCRT:gs_report.obj
+ 0001:0000b2d8       __report_rangecheckfailure 000000018000c2d8 f   MSVCRT:gs_report.obj
+ 0001:0000b2ec       __report_securityfailure   000000018000c2ec f   MSVCRT:gs_report.obj
+ 0001:0000b388       __report_securityfailureEx 000000018000c388 f   MSVCRT:gs_report.obj
+ 0001:0000b8b8       _CRT_INIT                  000000018000c8b8 f   MSVCRT:dll_dllmain.obj
+ 0001:0000b8c0       _DllMainCRTStartup         000000018000c8c0 f   MSVCRT:dll_dllmain.obj
+ 0001:0000b96c       __security_init_cookie     000000018000c96c f   MSVCRT:gs_support.obj
+ 0001:0000ba18       DllMain                    000000018000ca18 f   MSVCRT:dll_dllmain_stub.obj
+ 0001:0000ba3c       ?__scrt_initialize_type_info@@YAXXZ 000000018000ca3c f   MSVCRT:tncleanup.obj
+ 0001:0000ba4c       ?__scrt_uninitialize_type_info@@YAXXZ 000000018000ca4c f   MSVCRT:tncleanup.obj
+ 0001:0000ba58       __local_stdio_scanf_options 000000018000ca58 f i MSVCRT:default_local_stdio_options.obj
+ 0001:0000ba60       __scrt_initialize_default_local_stdio_options 000000018000ca60 f   MSVCRT:default_local_stdio_options.obj
+ 0001:0000ba7c       ?configure_argv@__scrt_narrow_argv_policy@@SAHXZ 000000018000ca7c f i MSVCRT:utility.obj
+ 0001:0000badc       ?initialize_environment@__scrt_narrow_environment_policy@@SAHXZ 000000018000cadc f i MSVCRT:utility.obj
+ 0001:0000bb14       NtCurrentTeb               000000018000cb14 f i MSVCRT:utility.obj
+ 0001:0000bb20       __scrt_acquire_startup_lock 000000018000cb20 f   MSVCRT:utility.obj
+ 0001:0000bb5c       __scrt_dllmain_after_initialize_c 000000018000cb5c f   MSVCRT:utility.obj
+ 0001:0000bb90       __scrt_dllmain_before_initialize_c 000000018000cb90 f   MSVCRT:utility.obj
+ 0001:0000bba8       __scrt_dllmain_crt_thread_attach 000000018000cba8 f   MSVCRT:utility.obj
+ 0001:0000bbd0       __scrt_dllmain_crt_thread_detach 000000018000cbd0 f   MSVCRT:utility.obj
+ 0001:0000bbe8       __scrt_dllmain_exception_filter 000000018000cbe8 f   MSVCRT:utility.obj
+ 0001:0000bc48       __scrt_dllmain_uninitialize_c 000000018000cc48 f   MSVCRT:utility.obj
+ 0001:0000bc78       __scrt_dllmain_uninitialize_critical 000000018000cc78 f   MSVCRT:utility.obj
+ 0001:0000bc8c       __scrt_initialize_crt      000000018000cc8c f   MSVCRT:utility.obj
+ 0001:0000bcd8       __scrt_initialize_onexit_tables 000000018000ccd8 f   MSVCRT:utility.obj
+ 0001:0000bd64       __scrt_is_nonwritable_in_current_image 000000018000cd64 f   MSVCRT:utility.obj
+ 0001:0000bdfc       __scrt_release_startup_lock 000000018000cdfc f   MSVCRT:utility.obj
+ 0001:0000be20       __scrt_uninitialize_crt    000000018000ce20 f   MSVCRT:utility.obj
+ 0001:0000be4c       _onexit                    000000018000ce4c f   MSVCRT:utility.obj
+ 0001:0000be88       at_quick_exit              000000018000ce88 f   MSVCRT:utility.obj
+ 0001:0000bea8       atexit                     000000018000cea8 f   MSVCRT:utility.obj
+ 0001:0000bec0       __scrt_get_dyn_tls_init_callback 000000018000cec0 f   MSVCRT:dyn_tls_init.obj
+ 0001:0000bec8       __crt_debugger_hook        000000018000cec8 f   MSVCRT:utility_desktop.obj
+ 0001:0000bed0       __scrt_fastfail            000000018000ced0 f   MSVCRT:utility_desktop.obj
+ 0001:0000c01c       __scrt_get_show_window_mode 000000018000d01c f   MSVCRT:utility_desktop.obj
+ 0001:0000c058       __scrt_initialize_mta      000000018000d058 f   MSVCRT:utility_desktop.obj
+ 0001:0000c060       __scrt_initialize_winrt    000000018000d060 f   MSVCRT:utility_desktop.obj
+ 0001:0000c064       __scrt_is_managed_app      000000018000d064 f   MSVCRT:utility_desktop.obj
+ 0001:0000c0b8       __scrt_set_unhandled_exception_filter 000000018000d0b8 f   MSVCRT:utility_desktop.obj
+ 0001:0000c0c8       __scrt_exe_initialize_mta  000000018000d0c8 f   MSVCRT:utility_desktop.obj
+ 0001:0000c0c8       __scrt_stub_for_initialize_mta 000000018000d0c8 f   MSVCRT:utility_desktop.obj
+ 0001:0000c0cc       __scrt_unhandled_exception_filter 000000018000d0cc f   MSVCRT:utility_desktop.obj
+ 0001:0000c128       _RTC_Initialize            000000018000d128 f   MSVCRT:initsect.obj
+ 0001:0000c164       _RTC_Terminate             000000018000d164 f   MSVCRT:initsect.obj
+ 0001:0000c1a0       _guard_check_icall_nop     000000018000d1a0 f i MSVCRT:guard_support.obj
+ 0001:0000c1a4       ReadNoFence64              000000018000d1a4 f i MSVCRT:guard_support.obj
+ 0001:0000c1a8       ReadPointerNoFence         000000018000d1a8 f i MSVCRT:guard_support.obj
+ 0001:0000c1ac       __castguard_check_failure_debugbreak 000000018000d1ac f i MSVCRT:guard_support.obj
+ 0001:0000c1c8       __castguard_check_failure_fastfail 000000018000d1c8 f i MSVCRT:guard_support.obj
+ 0001:0000c1ec       __castguard_check_failure_nop 000000018000d1ec f i MSVCRT:guard_support.obj
+ 0001:0000c1f0       __castguard_check_failure_os_handled 000000018000d1f0 f i MSVCRT:guard_support.obj
+ 0001:0000c24c       __castguard_check_failure_user_handled 000000018000d24c f i MSVCRT:guard_support.obj
+ 0001:0000c2c0       __castguard_set_user_handler 000000018000d2c0 f i MSVCRT:guard_support.obj
+ 0001:0000c2cc       __castguard_slow_path_check_debugbreak 000000018000d2cc f i MSVCRT:guard_support.obj
+ 0001:0000c300       __castguard_slow_path_check_fastfail 000000018000d300 f i MSVCRT:guard_support.obj
+ 0001:0000c33c       __castguard_slow_path_check_nop 000000018000d33c f i MSVCRT:guard_support.obj
+ 0001:0000c340       __castguard_slow_path_check_os_handled 000000018000d340 f i MSVCRT:guard_support.obj
+ 0001:0000c394       __castguard_slow_path_check_user_handled 000000018000d394 f i MSVCRT:guard_support.obj
+ 0001:0000c400       _guard_icall_checks_enforced 000000018000d400 f i MSVCRT:guard_support.obj
+ 0001:0000c418       _guard_rf_checks_enforced  000000018000d418 f i MSVCRT:guard_support.obj
+ 0001:0000c41c       __isa_available_init       000000018000d41c f   MSVCRT:cpu_disp.obj
+ 0001:0000c5c8       _get_startup_argv_mode     000000018000d5c8 f   MSVCRT:argv_mode.obj
+ 0001:0000c5d0       __scrt_is_ucrt_dll_in_use  000000018000d5d0 f   MSVCRT:ucrt_detection.obj
+ 0001:0000c5e0       RtlCaptureContext          000000018000d5e0 f   kernel32:KERNEL32.dll
+ 0001:0000c5e6       RtlLookupFunctionEntry     000000018000d5e6 f   kernel32:KERNEL32.dll
+ 0001:0000c5ec       RtlVirtualUnwind           000000018000d5ec f   kernel32:KERNEL32.dll
+ 0001:0000c5f2       UnhandledExceptionFilter   000000018000d5f2 f   kernel32:KERNEL32.dll
+ 0001:0000c5f8       SetUnhandledExceptionFilter 000000018000d5f8 f   kernel32:KERNEL32.dll
+ 0001:0000c5fe       GetCurrentProcess          000000018000d5fe f   kernel32:KERNEL32.dll
+ 0001:0000c604       TerminateProcess           000000018000d604 f   kernel32:KERNEL32.dll
+ 0001:0000c60a       IsProcessorFeaturePresent  000000018000d60a f   kernel32:KERNEL32.dll
+ 0001:0000c610       QueryPerformanceCounter    000000018000d610 f   kernel32:KERNEL32.dll
+ 0001:0000c616       GetCurrentProcessId        000000018000d616 f   kernel32:KERNEL32.dll
+ 0001:0000c61c       GetCurrentThreadId         000000018000d61c f   kernel32:KERNEL32.dll
+ 0001:0000c622       GetSystemTimeAsFileTime    000000018000d622 f   kernel32:KERNEL32.dll
+ 0001:0000c628       DisableThreadLibraryCalls  000000018000d628 f   kernel32:KERNEL32.dll
+ 0001:0000c62e       InitializeSListHead        000000018000d62e f   kernel32:KERNEL32.dll
+ 0001:0000c634       IsDebuggerPresent          000000018000d634 f   kernel32:KERNEL32.dll
+ 0001:0000c63a       GetStartupInfoW            000000018000d63a f   kernel32:KERNEL32.dll
+ 0001:0000c640       GetModuleHandleW           000000018000d640 f   kernel32:KERNEL32.dll
+ 0001:0000c646       memcpy                     000000018000d646 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000c64c       __C_specific_handler       000000018000d64c f   vcruntime:VCRUNTIME140.dll
+ 0001:0000c652       __std_type_info_destroy_list 000000018000d652 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000c658       __current_exception        000000018000d658 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000c65e       __current_exception_context 000000018000d65e f   vcruntime:VCRUNTIME140.dll
+ 0001:0000c664       memset                     000000018000d664 f   vcruntime:VCRUNTIME140.dll
+ 0001:0000c66a       calloc                     000000018000d66a f   ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0001:0000c670       free                       000000018000d670 f   ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0001:0000c676       strcmp                     000000018000d676 f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:0000c67c       strlen                     000000018000d67c f   ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0001:0000c682       __stdio_common_vsprintf    000000018000d682 f   ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0001:0000c688       malloc                     000000018000d688 f   ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0001:0000c68e       _initterm                  000000018000d68e f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c694       _initterm_e                000000018000d694 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c69a       _seh_filter_dll            000000018000d69a f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6a0       _configure_narrow_argv     000000018000d6a0 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6a6       _initialize_narrow_environment 000000018000d6a6 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6ac       _initialize_onexit_table   000000018000d6ac f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6b2       _register_onexit_function  000000018000d6b2 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6b8       _execute_onexit_table      000000018000d6b8 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6be       _crt_atexit                000000018000d6be f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6c4       _crt_at_quick_exit         000000018000d6c4 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6ca       _cexit                     000000018000d6ca f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6d0       terminate                  000000018000d6d0 f   ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0001:0000c6d8       __acrt_initialize          000000018000d6d8 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6d8       __scrt_stub_for_acrt_initialize 000000018000d6d8 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6d8       __vcrt_initialize          000000018000d6d8 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6dc       __acrt_thread_attach       000000018000d6dc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6dc       __scrt_stub_for_acrt_thread_attach 000000018000d6dc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6dc       __vcrt_thread_attach       000000018000d6dc f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6e0       __acrt_thread_detach       000000018000d6e0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6e0       __scrt_stub_for_acrt_thread_detach 000000018000d6e0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6e0       __vcrt_thread_detach       000000018000d6e0 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6e4       __acrt_uninitialize        000000018000d6e4 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6e4       __scrt_stub_for_acrt_uninitialize 000000018000d6e4 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6e4       __vcrt_uninitialize        000000018000d6e4 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6e8       __acrt_uninitialize_critical 000000018000d6e8 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6e8       __scrt_stub_for_acrt_uninitialize_critical 000000018000d6e8 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6e8       __vcrt_uninitialize_critical 000000018000d6e8 f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6ec       __scrt_stub_for_is_c_termination_complete 000000018000d6ec f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c6ec       _is_c_termination_complete 000000018000d6ec f   MSVCRT:ucrt_stubs.obj
+ 0001:0000c700       _guard_dispatch_icall_nop  000000018000d700 f   MSVCRT:guard_dispatch.obj
+ 0001:0000c720       _guard_xfg_dispatch_icall_nop 000000018000d720 f   MSVCRT:guard_xfg_dispatch.obj
+ 0002:00000000       __imp_GetCurrentThreadId   000000018000e000     kernel32:KERNEL32.dll
+ 0002:00000008       __imp_IsDebuggerPresent    000000018000e008     kernel32:KERNEL32.dll
+ 0002:00000010       __imp_GetStartupInfoW      000000018000e010     kernel32:KERNEL32.dll
+ 0002:00000018       __imp_RtlCaptureContext    000000018000e018     kernel32:KERNEL32.dll
+ 0002:00000020       __imp_RtlLookupFunctionEntry 000000018000e020     kernel32:KERNEL32.dll
+ 0002:00000028       __imp_RtlVirtualUnwind     000000018000e028     kernel32:KERNEL32.dll
+ 0002:00000030       __imp_UnhandledExceptionFilter 000000018000e030     kernel32:KERNEL32.dll
+ 0002:00000038       __imp_SetUnhandledExceptionFilter 000000018000e038     kernel32:KERNEL32.dll
+ 0002:00000040       __imp_GetCurrentProcess    000000018000e040     kernel32:KERNEL32.dll
+ 0002:00000048       __imp_TerminateProcess     000000018000e048     kernel32:KERNEL32.dll
+ 0002:00000050       __imp_IsProcessorFeaturePresent 000000018000e050     kernel32:KERNEL32.dll
+ 0002:00000058       __imp_QueryPerformanceCounter 000000018000e058     kernel32:KERNEL32.dll
+ 0002:00000060       __imp_GetCurrentProcessId  000000018000e060     kernel32:KERNEL32.dll
+ 0002:00000068       __imp_InitializeSListHead  000000018000e068     kernel32:KERNEL32.dll
+ 0002:00000070       __imp_GetSystemTimeAsFileTime 000000018000e070     kernel32:KERNEL32.dll
+ 0002:00000078       __imp_DisableThreadLibraryCalls 000000018000e078     kernel32:KERNEL32.dll
+ 0002:00000080       __imp_GetModuleHandleW     000000018000e080     kernel32:KERNEL32.dll
+ 0002:00000088       \177KERNEL32_NULL_THUNK_DATA 000000018000e088     kernel32:KERNEL32.dll
+ 0002:00000090       __imp___current_exception  000000018000e090     vcruntime:VCRUNTIME140.dll
+ 0002:00000098       __imp___std_type_info_destroy_list 000000018000e098     vcruntime:VCRUNTIME140.dll
+ 0002:000000a0       __imp___C_specific_handler 000000018000e0a0     vcruntime:VCRUNTIME140.dll
+ 0002:000000a8       __imp_memset               000000018000e0a8     vcruntime:VCRUNTIME140.dll
+ 0002:000000b0       __imp___current_exception_context 000000018000e0b0     vcruntime:VCRUNTIME140.dll
+ 0002:000000b8       __imp_memcpy               000000018000e0b8     vcruntime:VCRUNTIME140.dll
+ 0002:000000c0       \177VCRUNTIME140_NULL_THUNK_DATA 000000018000e0c0     vcruntime:VCRUNTIME140.dll
+ 0002:000000c8       __imp_calloc               000000018000e0c8     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000d0       __imp_malloc               000000018000e0d0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000d8       __imp_free                 000000018000e0d8     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000e0       \177api-ms-win-crt-heap-l1-1-0_NULL_THUNK_DATA 000000018000e0e0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000000e8       __imp__seh_filter_dll      000000018000e0e8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000f0       __imp__configure_narrow_argv 000000018000e0f0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:000000f8       __imp__initialize_narrow_environment 000000018000e0f8     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000100       __imp__initialize_onexit_table 000000018000e100     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000108       __imp__initterm_e          000000018000e108     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000110       __imp__execute_onexit_table 000000018000e110     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000118       __imp__crt_atexit          000000018000e118     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000120       __imp__crt_at_quick_exit   000000018000e120     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000128       __imp__cexit               000000018000e128     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000130       __imp_terminate            000000018000e130     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000138       __imp__register_onexit_function 000000018000e138     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000140       __imp__initterm            000000018000e140     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000148       \177api-ms-win-crt-runtime-l1-1-0_NULL_THUNK_DATA 000000018000e148     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00000150       __imp___stdio_common_vsprintf 000000018000e150     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000158       \177api-ms-win-crt-stdio-l1-1-0_NULL_THUNK_DATA 000000018000e158     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00000160       __imp_strlen               000000018000e160     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000168       __imp_strcmp               000000018000e168     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000170       \177api-ms-win-crt-string-l1-1-0_NULL_THUNK_DATA 000000018000e170     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00000178       __imp_emlrtMxGetLogicals   000000018000e178     libemlrt:libemlrt.dll
+ 0002:00000180       __imp_emlrtMxGetData       000000018000e180     libemlrt:libemlrt.dll
+ 0002:00000188       __imp_emlrtAlias           000000018000e188     libemlrt:libemlrt.dll
+ 0002:00000190       __imp_emlrtAssign          000000018000e190     libemlrt:libemlrt.dll
+ 0002:00000198       __imp_emlrtCheckStructR2012b 000000018000e198     libemlrt:libemlrt.dll
+ 0002:000001a0       __imp_emlrtCheckBuiltInR2012b 000000018000e1a0     libemlrt:libemlrt.dll
+ 0002:000001a8       __imp_emlrtCallMATLABR2012b 000000018000e1a8     libemlrt:libemlrt.dll
+ 0002:000001b0       __imp_emlrtDestroyArray    000000018000e1b0     libemlrt:libemlrt.dll
+ 0002:000001b8       __imp_emlrtCreateCharArray 000000018000e1b8     libemlrt:libemlrt.dll
+ 0002:000001c0       __imp_emlrtCreateLogicalScalar 000000018000e1c0     libemlrt:libemlrt.dll
+ 0002:000001c8       __imp_emlrtCreateNumericMatrix 000000018000e1c8     libemlrt:libemlrt.dll
+ 0002:000001d0       __imp_emlrtGetCell         000000018000e1d0     libemlrt:libemlrt.dll
+ 0002:000001d8       __imp_emlrtSetCell         000000018000e1d8     libemlrt:libemlrt.dll
+ 0002:000001e0       __imp_emlrtCreateCellMatrix 000000018000e1e0     libemlrt:libemlrt.dll
+ 0002:000001e8       __imp_emlrtSetFieldR2017b  000000018000e1e8     libemlrt:libemlrt.dll
+ 0002:000001f0       __imp_emlrtGetFieldR2017b  000000018000e1f0     libemlrt:libemlrt.dll
+ 0002:000001f8       __imp_emlrtCreateStructMatrix 000000018000e1f8     libemlrt:libemlrt.dll
+ 0002:00000200       __imp_emlrtInitCharArrayR2013a 000000018000e200     libemlrt:libemlrt.dll
+ 0002:00000208       \177libemlrt_NULL_THUNK_DATA 000000018000e208     libemlrt:libemlrt.dll
+ 0002:00000210       __imp_mexWarnMsgTxt_800    000000018000e210     libmex:libmex.dll
+ 0002:00000218       __imp_mexIsLocked_800      000000018000e218     libmex:libmex.dll
+ 0002:00000220       __imp_mexUnlock_800        000000018000e220     libmex:libmex.dll
+ 0002:00000228       __imp_mexCallMATLAB_800    000000018000e228     libmex:libmex.dll
+ 0002:00000230       __imp_mexPrintf_800        000000018000e230     libmex:libmex.dll
+ 0002:00000238       \177libmex_NULL_THUNK_DATA 000000018000e238     libmex:libmex.dll
+ 0002:00000240       __imp_cgxertSetRuntimeInstance 000000018000e240     libmwcgxert:libmwcgxert.dll
+ 0002:00000248       __imp_cgxertGetRuntimeInstance 000000018000e248     libmwcgxert:libmwcgxert.dll
+ 0002:00000250       __imp_cgxertGetInputPortSignal 000000018000e250     libmwcgxert:libmwcgxert.dll
+ 0002:00000258       __imp_cgxertSetGcb         000000018000e258     libmwcgxert:libmwcgxert.dll
+ 0002:00000260       __imp_cgxertRestoreGcb     000000018000e260     libmwcgxert:libmwcgxert.dll
+ 0002:00000268       __imp_cgxertGetEMLRTCtx    000000018000e268     libmwcgxert:libmwcgxert.dll
+ 0002:00000270       \177libmwcgxert_NULL_THUNK_DATA 000000018000e270     libmwcgxert:libmwcgxert.dll
+ 0002:00000278       __imp_mxSetFieldByNumber_800 000000018000e278     libmx:libmx.dll
+ 0002:00000280       __imp_mxGetString_800      000000018000e280     libmx:libmx.dll
+ 0002:00000288       __imp_mxCreateDoubleScalar_800 000000018000e288     libmx:libmx.dll
+ 0002:00000290       __imp_mxCreateDoubleMatrix_800 000000018000e290     libmx:libmx.dll
+ 0002:00000298       __imp_mxCreateNumericMatrix_800 000000018000e298     libmx:libmx.dll
+ 0002:000002a0       __imp_mxSetField_800       000000018000e2a0     libmx:libmx.dll
+ 0002:000002a8       __imp_mxGetPr_800          000000018000e2a8     libmx:libmx.dll
+ 0002:000002b0       __imp_mxGetN_800           000000018000e2b0     libmx:libmx.dll
+ 0002:000002b8       __imp_mxIsComplex_800      000000018000e2b8     libmx:libmx.dll
+ 0002:000002c0       __imp_mxIsChar_800         000000018000e2c0     libmx:libmx.dll
+ 0002:000002c8       __imp_mxIsNumeric_800      000000018000e2c8     libmx:libmx.dll
+ 0002:000002d0       __imp_mxGetData_800        000000018000e2d0     libmx:libmx.dll
+ 0002:000002d8       __imp_mxGetClassID_800     000000018000e2d8     libmx:libmx.dll
+ 0002:000002e0       __imp_mxGetM_800           000000018000e2e0     libmx:libmx.dll
+ 0002:000002e8       __imp_mxCalloc_800         000000018000e2e8     libmx:libmx.dll
+ 0002:000002f0       __imp_mxCreateStructMatrix_800 000000018000e2f0     libmx:libmx.dll
+ 0002:000002f8       __imp_mxCreateCellMatrix_800 000000018000e2f8     libmx:libmx.dll
+ 0002:00000300       __imp_mxCreateString_800   000000018000e300     libmx:libmx.dll
+ 0002:00000308       __imp_mxSetCell_800        000000018000e308     libmx:libmx.dll
+ 0002:00000310       \177libmx_NULL_THUNK_DATA  000000018000e310     libmx:libmx.dll
+ 0002:00000318       __guard_check_icall_fptr   000000018000e318     MSVCRT:guard_support.obj
+ 0002:00000320       __guard_xfg_check_icall_fptr 000000018000e320     MSVCRT:guard_support.obj
+ 0002:00000328       __guard_dispatch_icall_fptr 000000018000e328     MSVCRT:guard_support.obj
+ 0002:00000330       __guard_xfg_dispatch_icall_fptr 000000018000e330     MSVCRT:guard_support.obj
+ 0002:00000338       __guard_xfg_table_dispatch_icall_fptr 000000018000e338     MSVCRT:guard_support.obj
+ 0002:00000340       __castguard_check_failure_os_handled_fptr 000000018000e340     MSVCRT:guard_support.obj
+ 0002:00000348       __guard_memcpy_fptr        000000018000e348     vcruntime:softmemtag.obj
+ 0002:00000350       __xc_a                     000000018000e350     MSVCRT:initializers.obj
+ 0002:00000358       __xc_z                     000000018000e358     MSVCRT:initializers.obj
+ 0002:00000360       __xi_a                     000000018000e360     MSVCRT:initializers.obj
+ 0002:00000368       __xi_z                     000000018000e368     MSVCRT:initializers.obj
+ 0002:00000370       __xp_a                     000000018000e370     MSVCRT:initializers.obj
+ 0002:00000378       __xp_z                     000000018000e378     MSVCRT:initializers.obj
+ 0002:00000380       __xt_a                     000000018000e380     MSVCRT:initializers.obj
+ 0002:00000388       __xt_z                     000000018000e388     MSVCRT:initializers.obj
+ 0002:00000408       DYNAMIC_DIMENSION_DEF      000000018000e408     Starling_2020_cgxe_registry.obj
+ 0002:00000420       __real@0000000000000000    000000018000e420     Starling_2020_cgxe_registry.obj
+ 0002:00000428       __real@4010000000000000    000000018000e428     Starling_2020_cgxe_registry.obj
+ 0002:00000430       __real@41602cbca0000000    000000018000e430     Starling_2020_cgxe_registry.obj
+ 0002:00000438       __real@41a42bd052000000    000000018000e438     Starling_2020_cgxe_registry.obj
+ 0002:00000440       __real@41b9e4c4bd000000    000000018000e440     Starling_2020_cgxe_registry.obj
+ 0002:00000448       __real@41c2a48a40800000    000000018000e448     Starling_2020_cgxe_registry.obj
+ 0002:00000450       __real@41c2c2723e800000    000000018000e450     Starling_2020_cgxe_registry.obj
+ 0002:00000458       __real@41d32db0d9c00000    000000018000e458     Starling_2020_cgxe_registry.obj
+ 0002:00000460       __real@41d395a3a3400000    000000018000e460     Starling_2020_cgxe_registry.obj
+ 0002:00000468       __real@41d55b2df9400000    000000018000e468     Starling_2020_cgxe_registry.obj
+ 0002:00000470       __real@41d5820837400000    000000018000e470     Starling_2020_cgxe_registry.obj
+ 0002:00000478       __real@41d734d95bc00000    000000018000e478     Starling_2020_cgxe_registry.obj
+ 0002:00000480       __real@41d9aae936000000    000000018000e480     Starling_2020_cgxe_registry.obj
+ 0002:00000488       __real@41dc67f553c00000    000000018000e488     Starling_2020_cgxe_registry.obj
+ 0002:00000490       __real@41dcf8a184800000    000000018000e490     Starling_2020_cgxe_registry.obj
+ 0002:00000498       __real@41e13401bfc00000    000000018000e498     Starling_2020_cgxe_registry.obj
+ 0002:000004a0       __real@41e147e05a400000    000000018000e4a0     Starling_2020_cgxe_registry.obj
+ 0002:000004a8       __real@41e2069ed9a00000    000000018000e4a8     Starling_2020_cgxe_registry.obj
+ 0002:000004b0       __real@41e5b0b712600000    000000018000e4b0     Starling_2020_cgxe_registry.obj
+ 0002:000004b8       __real@bff0000000000000    000000018000e4b8     Starling_2020_cgxe_registry.obj
+ 0002:000004d0       _pDefaultRawDllMain        000000018000e4d0     MSVCRT:dll_dllmain.obj
+ 0002:000004d0       _pRawDllMain               000000018000e4d0     MSVCRT:dll_dllmain.obj
+ 0002:000004e0       __xmm@ffffffffffffffffffffffffffffffff 000000018000e4e0     MSVCRT:utility.obj
+ 0002:000004f0       _load_config_used          000000018000e4f0     MSVCRT:loadcfg.obj
+ 0002:00000680       __CastGuardVftablesStart   000000018000e680     MSVCRT:guard_support.obj
+ 0002:00000700       __CastGuardVftablesEnd     000000018000e700     MSVCRT:guard_support.obj
+ 0002:00000780       __volatile_metadata        000000018000e780     <linker-defined>
+ 0002:00000b40       __rtc_iaa                  000000018000eb40     MSVCRT:initsect.obj
+ 0002:00000b48       __rtc_izz                  000000018000eb48     MSVCRT:initsect.obj
+ 0002:00000b50       __rtc_taa                  000000018000eb50     MSVCRT:initsect.obj
+ 0002:00000b58       __rtc_tzz                  000000018000eb58     MSVCRT:initsect.obj
+ 0002:0000143c       __IMPORT_DESCRIPTOR_libmx  000000018000f43c     libmx:libmx.dll
+ 0002:00001450       __IMPORT_DESCRIPTOR_libmex 000000018000f450     libmex:libmex.dll
+ 0002:00001464       __IMPORT_DESCRIPTOR_libemlrt 000000018000f464     libemlrt:libemlrt.dll
+ 0002:00001478       __IMPORT_DESCRIPTOR_libmwcgxert 000000018000f478     libmwcgxert:libmwcgxert.dll
+ 0002:0000148c       __IMPORT_DESCRIPTOR_KERNEL32 000000018000f48c     kernel32:KERNEL32.dll
+ 0002:000014a0       __IMPORT_DESCRIPTOR_VCRUNTIME140 000000018000f4a0     vcruntime:VCRUNTIME140.dll
+ 0002:000014b4       __IMPORT_DESCRIPTOR_api-ms-win-crt-heap-l1-1-0 000000018000f4b4     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:000014c8       __IMPORT_DESCRIPTOR_api-ms-win-crt-string-l1-1-0 000000018000f4c8     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:000014dc       __IMPORT_DESCRIPTOR_api-ms-win-crt-stdio-l1-1-0 000000018000f4dc     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:000014f0       __IMPORT_DESCRIPTOR_api-ms-win-crt-runtime-l1-1-0 000000018000f4f0     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0002:00001504       __NULL_IMPORT_DESCRIPTOR   000000018000f504     libmx:libmx.dll
+ 0003:00000750       DYNAMIC_DIMENSION          0000000180011750     Starling_2020_cgxe_registry.obj
+ 0003:00002a40       __security_cookie_complement 0000000180013a40     MSVCRT:gs_cookie.obj
+ 0003:00002a48       __security_cookie          0000000180013a48     MSVCRT:gs_cookie.obj
+ 0003:00002a50       _fltused                   0000000180013a50     MSVCRT:fltused.obj
+ 0003:00002a54       __scrt_native_dllmain_reason 0000000180013a54     MSVCRT:utility.obj
+ 0003:00002a58       __isa_available            0000000180013a58     MSVCRT:cpu_disp.obj
+ 0003:00002a5c       __isa_enabled              0000000180013a5c     MSVCRT:cpu_disp.obj
+ 0003:00002a60       __memset_fast_string_threshold 0000000180013a60     MSVCRT:cpu_disp.obj
+ 0003:00002a68       __memset_nt_threshold      0000000180013a68     MSVCRT:cpu_disp.obj
+ 0003:00002a70       __scrt_ucrt_dll_is_in_use  0000000180013a70     MSVCRT:ucrt_stubs.obj
+ 0003:00003010       ?__type_info_root_node@@3U__type_info_node@@A 0000000180014010     MSVCRT:tncleanup.obj
+ 0003:00003020       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@4_KA 0000000180014020     MSVCRT:default_local_stdio_options.obj
+ 0003:00003028       ?_OptionsStorage@?1??__local_stdio_scanf_options@@9@4_KA 0000000180014028     MSVCRT:default_local_stdio_options.obj
+ 0003:00003030       __scrt_current_native_startup_state 0000000180014030     MSVCRT:utility.obj
+ 0003:00003038       __scrt_native_startup_lock 0000000180014038     MSVCRT:utility.obj
+ 0003:00003078       __scrt_debugger_hook_flag  0000000180014078     MSVCRT:utility_desktop.obj
+ 0003:00003080       __castguard_check_failure_user_handled_fptr 0000000180014080     MSVCRT:guard_support.obj
+ 0003:00003088       __favor                    0000000180014088     MSVCRT:cpu_disp.obj
+ 0003:00003090       ?_OptionsStorage@?1??__local_stdio_printf_options@@9@9 0000000180014090     <common>
+ 0003:00003098       __dyn_tls_init_callback    0000000180014098     <common>
+
+ entry point at        0001:0000b8c0
+
+ Static symbols
+
+ 0000:00000000       .debug$S                   0000000180000000     Starling_2020_cgxe.exp
+ 0000:00000000       _volmd                     0000000180000000     Starling_2020_cgxe_registry.obj
+ 0000:00000000       _volmd                     0000000180000000     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     kernel32:KERNEL32.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libemlrt:libemlrt.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmex:libmex.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmwcgxert:libmwcgxert.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       .debug$S                   0000000180000000     libmx:libmx.dll
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:cpu_disp.obj
+ 0002:ffff2000       __guard_ehcont_?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180000000     MSVCRT:dll_dllmain.obj
+ 0002:ffff2000       __guard_fids_?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 0000000180000000     MSVCRT:dll_dllmain.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:gs_report.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:gs_report.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:gs_report.obj
+ 0002:ffff2000       __guard_fids__             0000000180000000     MSVCRT:guard_support.obj
+ 0002:ffff2000       __guard_fids__             0000000180000000     MSVCRT:guard_support.obj
+ 0002:ffff2000       __guard_fids__guard_icall_checks_enforced 0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:guard_support.obj
+ 0002:ffff2000       __guard_ehcont___scrt_is_nonwritable_in_current_image 0000000180000000     MSVCRT:utility.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:utility.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:utility.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:utility.obj
+ 0002:ffff2000       __guard_fids___scrt_set_unhandled_exception_filter 0000000180000000     MSVCRT:utility_desktop.obj
+ 0000:00000000       _volmd                     0000000180000000     MSVCRT:utility_desktop.obj
+ 0002:ffff2000       __guard_fids__             0000000180000000     vcruntime:softmemtag.obj
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000000       .debug$S                   0000000180000000     vcruntime:VCRUNTIME140.dll
+ 0000:00000010       _volmd                     0000000180000010     Starling_2020_cgxe_registry.obj
+ 0000:00000010       _volmd                     0000000180000010     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0000:00000020       _volmd                     0000000180000020     Starling_2020_cgxe_registry.obj
+ 0000:00000020       _volmd                     0000000180000020     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0000:00000030       _volmd                     0000000180000030     Starling_2020_cgxe_registry.obj
+ 0000:00000030       _volmd                     0000000180000030     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0000:00000040       _volmd                     0000000180000040     Starling_2020_cgxe_registry.obj
+ 0000:00000050       _volmd                     0000000180000050     Starling_2020_cgxe_registry.obj
+ 0000:00000060       _volmd                     0000000180000060     Starling_2020_cgxe_registry.obj
+ 0000:00000070       _volmd                     0000000180000070     Starling_2020_cgxe_registry.obj
+ 0000:00000080       _volmd                     0000000180000080     Starling_2020_cgxe_registry.obj
+ 0000:00000090       _volmd                     0000000180000090     Starling_2020_cgxe_registry.obj
+ 0000:000000a0       _volmd                     00000001800000a0     Starling_2020_cgxe_registry.obj
+ 0000:000000b0       _volmd                     00000001800000b0     Starling_2020_cgxe_registry.obj
+ 0000:000000c0       _volmd                     00000001800000c0     Starling_2020_cgxe_registry.obj
+ 0000:000000d0       _volmd                     00000001800000d0     Starling_2020_cgxe_registry.obj
+ 0000:000000e0       _volmd                     00000001800000e0     Starling_2020_cgxe_registry.obj
+ 0001:00000160       cgxe_mdl_start             0000000180001160 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000001f0       cgxe_mdl_initialize        00000001800011f0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00000270       cgxe_mdl_outputs           0000000180001270 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00000300       cgxe_mdl_update            0000000180001300 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00000310       cgxe_mdl_derivative        0000000180001310 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00000320       cgxe_mdl_enable            0000000180001320 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00000330       cgxe_mdl_disable           0000000180001330 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00000340       cgxe_mdl_terminate         0000000180001340 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00000390       mw__internal__call__setup  0000000180001390 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00000420       TCPSend_TCPSend            0000000180001420 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000004c0       SystemCore_setup           00000001800014c0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000007a0       SystemCore_checkTunablePropChange 00000001800017a0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000009a0       mw__internal__call__reset  00000001800019a0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00000e70       mw__internal__call__step   0000000180001e70 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000013a0       emlrt_marshallOut          00000001800023a0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000015c0       cgxe_mdl_get_sim_state     00000001800025c0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001600       emlrt_marshallIn           0000000180002600 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000016d0       b_emlrt_marshallIn         00000001800026d0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001740       c_emlrt_marshallIn         0000000180002740 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000018c0       d_emlrt_marshallIn         00000001800028c0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001910       e_emlrt_marshallIn         0000000180002910 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001960       f_emlrt_marshallIn         0000000180002960 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:000019b0       g_emlrt_marshallIn         00000001800029b0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001a20       cgxe_mdl_set_sim_state     0000000180002a20 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001a90       message                    0000000180002a90 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001b30       getString                  0000000180002b30 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001ba0       error                      0000000180002ba0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001c30       b_message                  0000000180002c30 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001ca0       h_emlrt_marshallIn         0000000180002ca0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001d10       i_emlrt_marshallIn         0000000180002d10 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001d90       j_emlrt_marshallIn         0000000180002d90 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001e10       init_simulink_io_address   0000000180002e10 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001e60       mdlOutputs_oWimVkY7aqghsjjpPwpaX 0000000180002e60 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001ea0       mdlInitialize_oWimVkY7aqghsjjpPwpaX 0000000180002ea0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001ed0       mdlUpdate_oWimVkY7aqghsjjpPwpaX 0000000180002ed0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001f10       mdlDerivatives_oWimVkY7aqghsjjpPwpaX 0000000180002f10 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001f40       getSimState_oWimVkY7aqghsjjpPwpaX 0000000180002f40 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001f80       setSimState_oWimVkY7aqghsjjpPwpaX 0000000180002f80 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00001fc0       mdlTerminate_oWimVkY7aqghsjjpPwpaX 0000000180002fc0 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00002000       mdlEnable_oWimVkY7aqghsjjpPwpaX 0000000180003000 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00002030       mdlDisable_oWimVkY7aqghsjjpPwpaX 0000000180003030 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00002060       mdlStart_oWimVkY7aqghsjjpPwpaX 0000000180003060 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:00002170       mdlProcessParameters_oWimVkY7aqghsjjpPwpaX 0000000180003170 f   m_oWimVkY7aqghsjjpPwpaX.obj
+ 0001:0000413c       $LN147                     000000018000513c     Starling_2020_cgxe_registry.obj
+ 0001:00004fa4       $LN22                      0000000180005fa4     Starling_2020_cgxe_registry.obj
+ 0001:000056a4       $LN26                      00000001800066a4     Starling_2020_cgxe_registry.obj
+ 0001:00005d84       $LN24                      0000000180006d84     Starling_2020_cgxe_registry.obj
+ 0001:00006abc       $LN30                      0000000180007abc     Starling_2020_cgxe_registry.obj
+ 0001:000094a0       mdlStart                   000000018000a4a0 f   Starling_2020_cgxe_registry.obj
+ 0001:000094e0       mdlInitializeConditions    000000018000a4e0 f   Starling_2020_cgxe_registry.obj
+ 0001:00009500       mdlUpdate                  000000018000a500 f   Starling_2020_cgxe_registry.obj
+ 0001:00009530       mdlOutputs                 000000018000a530 f   Starling_2020_cgxe_registry.obj
+ 0001:00009560       mdlTerminate               000000018000a560 f   Starling_2020_cgxe_registry.obj
+ 0001:00009580       mdlInitializeSizes         000000018000a580 f   Starling_2020_cgxe_registry.obj
+ 0001:00009590       mdlInitializeSampleTimes   000000018000a590 f   Starling_2020_cgxe_registry.obj
+ 0001:000095a0       cgxe_get_supported_modules 000000018000a5a0 f   Starling_2020_cgxe_registry.obj
+ 0001:00009670       cgxe_process_get_checksums 000000018000a670 f   Starling_2020_cgxe_registry.obj
+ 0001:00009a00       cgxe_mex_unlock_call       000000018000aa00 f   Starling_2020_cgxe_registry.obj
+ 0001:00009a40       cgxe_unpack_simstruct      000000018000aa40 f   Starling_2020_cgxe_registry.obj
+ 0001:00009ae0       cgxe_get_sim_state         000000018000aae0 f   Starling_2020_cgxe_registry.obj
+ 0001:00009b50       cgxe_set_sim_state         000000018000ab50 f   Starling_2020_cgxe_registry.obj
+ 0001:00009bd0       cgxe_get_BuildInfoUpdate   000000018000abd0 f   Starling_2020_cgxe_registry.obj
+ 0001:00009ca0       cgxe_get_fallback_info     000000018000aca0 f   Starling_2020_cgxe_registry.obj
+ 0001:00009d70       ProcessMexSfunctionCmdLineCall 000000018000ad70 f   Starling_2020_cgxe_registry.obj
+ 0001:00009fa0       mdlZeroCrossings           000000018000afa0 f   Starling_2020_cgxe_registry.obj
+ 0001:00009ff0       mdlGetTimeOfNextVarHit     000000018000aff0 f   Starling_2020_cgxe_registry.obj
+ 0001:0000a040       _RegNumInputPortsCB        000000018000b040 f   Starling_2020_cgxe_registry.obj
+ 0001:0000a0c0       _RegNumOutputPortsCB       000000018000b0c0 f   Starling_2020_cgxe_registry.obj
+ 0001:0000a140       _CreateSimStruct           000000018000b140 f   Starling_2020_cgxe_registry.obj
+ 0001:0000a370       _ProcessMexSfunctionCmdLineCall 000000018000b370 f   Starling_2020_cgxe_registry.obj
+ 0001:0000ad00       ReportIndexOutOfBoundsError 000000018000bd00 f   Starling_2020_cgxe_registry.obj
+ 0001:0000b1a0       $$000000                   000000018000c1a0     MSVCRT:amdsecgs.obj
+ 0001:0000b498       capture_current_context    000000018000c498 f   MSVCRT:gs_report.obj
+ 0001:0000b508       capture_previous_context   000000018000c508 f   MSVCRT:gs_report.obj
+ 0001:0000b57c       ?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000c57c f   MSVCRT:dll_dllmain.obj
+ 0001:0000b5cc       ?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 000000018000c5cc f   MSVCRT:dll_dllmain.obj
+ 0001:0000b6e4       ?dllmain_crt_process_detach@@YAH_N@Z 000000018000c6e4 f   MSVCRT:dll_dllmain.obj
+ 0001:0000b768       ?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000c768 f   MSVCRT:dll_dllmain.obj
+ 0001:0000b89c       ?dllmain_raw@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000c89c f   MSVCRT:dll_dllmain.obj
+ 0001:0000b900       __get_entropy              000000018000c900 f   MSVCRT:gs_support.obj
+ 0001:0000ba90       ?find_pe_section@@YAPEAU_IMAGE_SECTION_HEADER@@QEAE_K@Z 000000018000ca90 f   MSVCRT:utility.obj
+ 0001:0000bae4       ?is_potentially_valid_image_base@@YA_NQEAX@Z 000000018000cae4 f   MSVCRT:utility.obj
+ 0001:0000c22c       __castguard_check_failure_os_handled_wrapper 000000018000d22c f   MSVCRT:guard_support.obj
+ 0001:0000c284       __castguard_check_failure_user_handled_wrapper 000000018000d284 f   MSVCRT:guard_support.obj
+ 0001:0000c2a0       __castguard_compat_check   000000018000d2a0 f   MSVCRT:guard_support.obj
+ 0001:0000c3e4       __castguard_slow_path_compat_check 000000018000d3e4 f   MSVCRT:guard_support.obj
+ 0001:0000c6f0       $$000000                   000000018000d6f0     MSVCRT:guard_dispatch.obj
+ 0001:0000c710       $$000000                   000000018000d710     MSVCRT:guard_xfg_dispatch.obj
+ 0001:0000c726       ?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 000000018000d726 f   MSVCRT:dll_dllmain.obj
+ 0001:0000c73d       ?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000d73d f   MSVCRT:dll_dllmain.obj
+ 0001:0000c756       ?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000d756 f   MSVCRT:dll_dllmain.obj
+ 0001:0000c76a       ?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 000000018000d76a f   MSVCRT:dll_dllmain.obj
+ 0001:0000c7a0       __scrt_is_nonwritable_in_current_image$filt$0 000000018000d7a0 f   MSVCRT:utility.obj
+ 0002:00000390       ?iv@?1??SystemCore_setup@@9@9 000000018000e390     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000398       ?iv1@?1??SystemCore_setup@@9@9 000000018000e398     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003a0       ?iv2@?1??SystemCore_setup@@9@9 000000018000e3a0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003a8       ?iv@?1??SystemCore_checkTunablePropChange@@9@9 000000018000e3a8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003b0       ?iv1@?1??SystemCore_checkTunablePropChange@@9@9 000000018000e3b0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003b8       ?iv@?1??mw__internal__call__reset@@9@9 000000018000e3b8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003c0       ?iv1@?1??mw__internal__call__reset@@9@9 000000018000e3c0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003c8       ?iv2@?1??mw__internal__call__reset@@9@9 000000018000e3c8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003d0       ?iv3@?1??mw__internal__call__reset@@9@9 000000018000e3d0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003d8       ?iv4@?1??mw__internal__call__reset@@9@9 000000018000e3d8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003e0       ?iv@?1??mw__internal__call__step@@9@9 000000018000e3e0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003e8       ?iv1@?1??mw__internal__call__step@@9@9 000000018000e3e8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003f0       ?iv2@?1??mw__internal__call__step@@9@9 000000018000e3f0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003f8       ?dims@?1??c_emlrt_marshallIn@@9@9 000000018000e3f8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000003fc       ?dims@?1??h_emlrt_marshallIn@@9@9 000000018000e3fc     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000400       ?dims@?1??i_emlrt_marshallIn@@9@9 000000018000e400     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000404       ?dims@?1??j_emlrt_marshallIn@@9@9 000000018000e404     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:000004c0       GS_ExceptionPointers       000000018000e4c0     MSVCRT:gs_report.obj
+ 0002:00000b60       $unwind$cgxe_Starling_2020_method_dispatcher 000000018000eb60     Starling_2020_cgxe.obj
+ 0002:00000b68       $unwind$method_dispatcher_oWimVkY7aqghsjjpPwpaX 000000018000eb68     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000b70       $unwind$cgxe_mdl_start     000000018000eb70     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000b78       $unwind$cgxe_mdl_initialize 000000018000eb78     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000b80       $unwind$cgxe_mdl_outputs   000000018000eb80     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000b88       $unwind$cgxe_mdl_terminate 000000018000eb88     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000b90       $unwind$mw__internal__call__setup 000000018000eb90     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000b98       $unwind$TCPSend_TCPSend    000000018000eb98     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000ba0       $unwind$SystemCore_setup   000000018000eba0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000bb0       $unwind$SystemCore_checkTunablePropChange 000000018000ebb0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000bc0       $unwind$mw__internal__call__reset 000000018000ebc0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000bd0       $unwind$mw__internal__call__step 000000018000ebd0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000be0       $unwind$emlrt_marshallOut  000000018000ebe0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000be8       $unwind$cgxe_mdl_get_sim_state 000000018000ebe8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000bf0       $unwind$emlrt_marshallIn   000000018000ebf0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000bf8       $unwind$b_emlrt_marshallIn 000000018000ebf8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c00       $unwind$c_emlrt_marshallIn 000000018000ec00     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c08       $unwind$d_emlrt_marshallIn 000000018000ec08     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c10       $unwind$e_emlrt_marshallIn 000000018000ec10     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c18       $unwind$f_emlrt_marshallIn 000000018000ec18     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c20       $unwind$g_emlrt_marshallIn 000000018000ec20     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c28       $unwind$cgxe_mdl_set_sim_state 000000018000ec28     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c30       $unwind$message            000000018000ec30     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c38       $unwind$getString          000000018000ec38     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c40       $unwind$error              000000018000ec40     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c48       $unwind$b_message          000000018000ec48     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c50       $unwind$h_emlrt_marshallIn 000000018000ec50     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c58       $unwind$i_emlrt_marshallIn 000000018000ec58     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c60       $unwind$j_emlrt_marshallIn 000000018000ec60     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c68       $unwind$init_simulink_io_address 000000018000ec68     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c70       $unwind$mdlOutputs_oWimVkY7aqghsjjpPwpaX 000000018000ec70     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c78       $unwind$mdlInitialize_oWimVkY7aqghsjjpPwpaX 000000018000ec78     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c80       $unwind$mdlUpdate_oWimVkY7aqghsjjpPwpaX 000000018000ec80     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c88       $unwind$mdlDerivatives_oWimVkY7aqghsjjpPwpaX 000000018000ec88     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c90       $unwind$getSimState_oWimVkY7aqghsjjpPwpaX 000000018000ec90     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000c98       $unwind$setSimState_oWimVkY7aqghsjjpPwpaX 000000018000ec98     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000ca0       $unwind$mdlTerminate_oWimVkY7aqghsjjpPwpaX 000000018000eca0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000ca8       $unwind$mdlEnable_oWimVkY7aqghsjjpPwpaX 000000018000eca8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000cb0       $unwind$mdlDisable_oWimVkY7aqghsjjpPwpaX 000000018000ecb0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000cb8       $unwind$mdlStart_oWimVkY7aqghsjjpPwpaX 000000018000ecb8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000cc0       $unwind$cgxe_oWimVkY7aqghsjjpPwpaX_BuildInfoUpdate 000000018000ecc0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000cc8       $unwind$cgxe_oWimVkY7aqghsjjpPwpaX_fallback_info 000000018000ecc8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0002:00000cd0       $unwind$_vsnprintf_l       000000018000ecd0     Starling_2020_cgxe_registry.obj
+ 0002:00000cd8       $unwind$_vsprintf_l        000000018000ecd8     Starling_2020_cgxe_registry.obj
+ 0002:00000ce0       $unwind$sprintf            000000018000ece0     Starling_2020_cgxe_registry.obj
+ 0002:00000ce8       $unwind$mexFunction        000000018000ece8     Starling_2020_cgxe_registry.obj
+ 0002:00000cf8       $unwind$_ssSetInputPortDirectFeedThroughFcn 000000018000ecf8     Starling_2020_cgxe_registry.obj
+ 0002:00000d08       $unwind$_ssSetRWorkValueFcn 000000018000ed08     Starling_2020_cgxe_registry.obj
+ 0002:00000d10       $unwind$_ssGetRWorkValueFcn 000000018000ed10     Starling_2020_cgxe_registry.obj
+ 0002:00000d18       $unwind$_ssSetIWorkValueFcn 000000018000ed18     Starling_2020_cgxe_registry.obj
+ 0002:00000d20       $unwind$_ssGetIWorkValueFcn 000000018000ed20     Starling_2020_cgxe_registry.obj
+ 0002:00000d28       $unwind$_ssSetPWorkValueFcn 000000018000ed28     Starling_2020_cgxe_registry.obj
+ 0002:00000d30       $unwind$_ssGetPWorkValueFcn 000000018000ed30     Starling_2020_cgxe_registry.obj
+ 0002:00000d38       $unwind$_ssGetInputPortSignalFcn 000000018000ed38     Starling_2020_cgxe_registry.obj
+ 0002:00000d48       $unwind$_ssGetInputPortBufferDstPortFcn 000000018000ed48     Starling_2020_cgxe_registry.obj
+ 0002:00000d50       $unwind$_ssGetInputPortSignalPtrsFcn 000000018000ed50     Starling_2020_cgxe_registry.obj
+ 0002:00000d60       $unwind$ssGetParameterTuningCompliance 000000018000ed60     Starling_2020_cgxe_registry.obj
+ 0002:00000d68       $unwind$_ssReadInputStringFcn 000000018000ed68     Starling_2020_cgxe_registry.obj
+ 0002:00000d70       $unwind$ssGetDTypeIdFromMxArray 000000018000ed70     Starling_2020_cgxe_registry.obj
+ 0002:00000d78       $unwind$ssWriteRTWMx2dMatParam 000000018000ed78     Starling_2020_cgxe_registry.obj
+ 0002:00000d80       $unwind$ssWriteRTWMxVectParam 000000018000ed80     Starling_2020_cgxe_registry.obj
+ 0002:00000d88       $unwind$ssWriteRTWParameters 000000018000ed88     Starling_2020_cgxe_registry.obj
+ 0002:00000d90       $unwind$ssWriteRTWParamSettings 000000018000ed90     Starling_2020_cgxe_registry.obj
+ 0002:00000d98       $unwind$ssWriteRTWStr      000000018000ed98     Starling_2020_cgxe_registry.obj
+ 0002:00000da0       $unwind$ssWriteRTWWorkVect 000000018000eda0     Starling_2020_cgxe_registry.obj
+ 0002:00000db4       $unwind$ssWarning          000000018000edb4     Starling_2020_cgxe_registry.obj
+ 0002:00000dc8       $unwind$ssGetRootSS        000000018000edc8     Starling_2020_cgxe_registry.obj
+ 0002:00000dd0       $unwind$ssGetParentSS      000000018000edd0     Starling_2020_cgxe_registry.obj
+ 0002:00000dd8       $unwind$ssWriteRTWNameValuePair 000000018000edd8     Starling_2020_cgxe_registry.obj
+ 0002:00000de0       $unwind$_ssSetInputPortMatrixDimensions 000000018000ede0     Starling_2020_cgxe_registry.obj
+ 0002:00000dec       $unwind$_ssSetOutputPortMatrixDimensions 000000018000edec     Starling_2020_cgxe_registry.obj
+ 0002:00000df8       $unwind$_ssSetInputPortVectorDimension 000000018000edf8     Starling_2020_cgxe_registry.obj
+ 0002:00000e04       $unwind$_ssSetOutputPortVectorDimension 000000018000ee04     Starling_2020_cgxe_registry.obj
+ 0002:00000e10       $unwind$ssIsRunTimeParamTunable 000000018000ee10     Starling_2020_cgxe_registry.obj
+ 0002:00000e18       $unwind$ssGetSFuncBlockHandle 000000018000ee18     Starling_2020_cgxe_registry.obj
+ 0002:00000e20       $unwind$_ssGetCallSystemNumFcnCallDestinations 000000018000ee20     Starling_2020_cgxe_registry.obj
+ 0002:00000e28       $unwind$_ssGetCurrentInputPortWidth 000000018000ee28     Starling_2020_cgxe_registry.obj
+ 0002:00000e30       $unwind$_ssGetCurrentOutputPortWidth 000000018000ee30     Starling_2020_cgxe_registry.obj
+ 0002:00000e38       $unwind$ssGetIsZeroCrossControlDisabled 000000018000ee38     Starling_2020_cgxe_registry.obj
+ 0002:00000e40       $unwind$ssSetIsInputPortUsedForContZcSignal 000000018000ee40     Starling_2020_cgxe_registry.obj
+ 0002:00000e48       $unwind$ssSetZcSignalIsZcElementDisc 000000018000ee48     Starling_2020_cgxe_registry.obj
+ 0002:00000e58       $unwind$ssSetZcSignalName  000000018000ee58     Starling_2020_cgxe_registry.obj
+ 0002:00000e60       $unwind$ssSetZcSignalWidth 000000018000ee60     Starling_2020_cgxe_registry.obj
+ 0002:00000e68       $unwind$ssSetZcSignalZcEventType 000000018000ee68     Starling_2020_cgxe_registry.obj
+ 0002:00000e70       $unwind$ssSetZcSignalType  000000018000ee70     Starling_2020_cgxe_registry.obj
+ 0002:00000e78       $unwind$ssSetZcSignalZcTol 000000018000ee78     Starling_2020_cgxe_registry.obj
+ 0002:00000e80       $unwind$ssSetZcSignalNeedsEventNotification 000000018000ee80     Starling_2020_cgxe_registry.obj
+ 0002:00000e88       $unwind$ssCreateAndAddZcSignalInfo 000000018000ee88     Starling_2020_cgxe_registry.obj
+ 0002:00000e90       $unwind$ssCloneAndAddZcSignalInfo 000000018000ee90     Starling_2020_cgxe_registry.obj
+ 0002:00000e98       $unwind$ssGetNumZcSignals  000000018000ee98     Starling_2020_cgxe_registry.obj
+ 0002:00000ea0       $unwind$ssGetZcSignalVector 000000018000eea0     Starling_2020_cgxe_registry.obj
+ 0002:00000ea8       $unwind$ssGetZcSignalName  000000018000eea8     Starling_2020_cgxe_registry.obj
+ 0002:00000eb0       $unwind$ssGetZcSignalWidth 000000018000eeb0     Starling_2020_cgxe_registry.obj
+ 0002:00000eb8       $unwind$ssGetZcSignalZcEventType 000000018000eeb8     Starling_2020_cgxe_registry.obj
+ 0002:00000ec0       $unwind$ssGetZcSignalZcEvents 000000018000eec0     Starling_2020_cgxe_registry.obj
+ 0002:00000ec8       $unwind$ssGetZcSignalType  000000018000eec8     Starling_2020_cgxe_registry.obj
+ 0002:00000ed0       $unwind$ssGetZcSignalZcTol 000000018000eed0     Starling_2020_cgxe_registry.obj
+ 0002:00000ed8       $unwind$ssGetZcSignalNeedsEventNotification 000000018000eed8     Starling_2020_cgxe_registry.obj
+ 0002:00000ee0       $unwind$ssGetZcSignalIsZcElementDisc 000000018000eee0     Starling_2020_cgxe_registry.obj
+ 0002:00000ef0       $unwind$ssGetIsInputPortElementContinuous 000000018000eef0     Starling_2020_cgxe_registry.obj
+ 0002:00000f00       $unwind$_ssGetAbsTol       000000018000ef00     Starling_2020_cgxe_registry.obj
+ 0002:00000f08       $unwind$_ssSetInputPortReusableFcn 000000018000ef08     Starling_2020_cgxe_registry.obj
+ 0002:00000f10       $unwind$_ssSetOutputPortReusableFcn 000000018000ef10     Starling_2020_cgxe_registry.obj
+ 0002:00000f18       $unwind$_ssSetSymbolicDimsSupport 000000018000ef18     Starling_2020_cgxe_registry.obj
+ 0002:00000f20       $unwind$_ssRegisterSymbolicDimsExpr 000000018000ef20     Starling_2020_cgxe_registry.obj
+ 0002:00000f28       $unwind$_ssRegisterSymbolicDimsMATLABExpr 000000018000ef28     Starling_2020_cgxe_registry.obj
+ 0002:00000f30       $unwind$_ssRegisterSymbolicDims 000000018000ef30     Starling_2020_cgxe_registry.obj
+ 0002:00000f38       $unwind$_ssRegisterSymbolicDimsString 000000018000ef38     Starling_2020_cgxe_registry.obj
+ 0002:00000f40       $unwind$_ssRegisterSymbolicDimsIntValue 000000018000ef40     Starling_2020_cgxe_registry.obj
+ 0002:00000f48       $unwind$_ssRegisterSymbolicEqualRelation 000000018000ef48     Starling_2020_cgxe_registry.obj
+ 0002:00000f50       $unwind$_ssRegisterSymbolicEqualValue 000000018000ef50     Starling_2020_cgxe_registry.obj
+ 0002:00000f58       $unwind$_ssAmendLeadingSymbolicDims 000000018000ef58     Starling_2020_cgxe_registry.obj
+ 0002:00000f60       $unwind$_ssAmendTrailingSymbolicDims 000000018000ef60     Starling_2020_cgxe_registry.obj
+ 0002:00000f68       $unwind$_ssRegisterSymbolicDimsPlus 000000018000ef68     Starling_2020_cgxe_registry.obj
+ 0002:00000f70       $unwind$_ssRegisterSymbolicDimsMinus 000000018000ef70     Starling_2020_cgxe_registry.obj
+ 0002:00000f78       $unwind$_ssRegisterSymbolicDimsMultiply 000000018000ef78     Starling_2020_cgxe_registry.obj
+ 0002:00000f80       $unwind$_ssRegisterSymbolicDimsDivide 000000018000ef80     Starling_2020_cgxe_registry.obj
+ 0002:00000f88       $unwind$_ssGetNumSymbolicDims 000000018000ef88     Starling_2020_cgxe_registry.obj
+ 0002:00000f90       $unwind$_ssGetSymbolicDim  000000018000ef90     Starling_2020_cgxe_registry.obj
+ 0002:00000f98       $unwind$_ssSetInputPortSymbolicDimsId 000000018000ef98     Starling_2020_cgxe_registry.obj
+ 0002:00000fa0       $unwind$_ssGetCompInputPortSymbolicDimsId 000000018000efa0     Starling_2020_cgxe_registry.obj
+ 0002:00000fa8       $unwind$_ssSetCompInputPortSymbolicDimsId 000000018000efa8     Starling_2020_cgxe_registry.obj
+ 0002:00000fb0       $unwind$_ssSetOutputPortSymbolicDimsId 000000018000efb0     Starling_2020_cgxe_registry.obj
+ 0002:00000fb8       $unwind$_ssGetCompOutputPortSymbolicDimsId 000000018000efb8     Starling_2020_cgxe_registry.obj
+ 0002:00000fc0       $unwind$_ssSetCompOutputPortSymbolicDimsId 000000018000efc0     Starling_2020_cgxe_registry.obj
+ 0002:00000fc8       $unwind$_ssGetDWorkSymbolicDimsId 000000018000efc8     Starling_2020_cgxe_registry.obj
+ 0002:00000fd0       $unwind$_ssSetDWorkSymbolicDimsId 000000018000efd0     Starling_2020_cgxe_registry.obj
+ 0002:00000fd8       $unwind$_ssGetCompDWorkSymbolicDimsId 000000018000efd8     Starling_2020_cgxe_registry.obj
+ 0002:00000fe0       $unwind$_ssSetCompDWorkSymbolicDimsId 000000018000efe0     Starling_2020_cgxe_registry.obj
+ 0002:00000fe8       $unwind$_ssCreateSLCGStringBuffer 000000018000efe8     Starling_2020_cgxe_registry.obj
+ 0002:00000ff0       $unwind$_ssAddToSLCGStringBuffer 000000018000eff0     Starling_2020_cgxe_registry.obj
+ 0002:00000ff8       $unwind$_ssGetPointerContainedData 000000018000eff8     Starling_2020_cgxe_registry.obj
+ 0002:00001000       $unwind$_ssGetPointerContainedDataWidth 000000018000f000     Starling_2020_cgxe_registry.obj
+ 0002:00001008       $unwind$_ssRegisterDynamicArrayDataTypeFcn 000000018000f008     Starling_2020_cgxe_registry.obj
+ 0002:00001010       $unwind$_ssGetDynamicArrayContainedDataCurrentWidthFcn 000000018000f010     Starling_2020_cgxe_registry.obj
+ 0002:00001018       $unwind$_ssGetDynamicArrayContainedDataFcn 000000018000f018     Starling_2020_cgxe_registry.obj
+ 0002:00001020       $unwind$_ssGetInputPortDynamicArrayDataFcn 000000018000f020     Starling_2020_cgxe_registry.obj
+ 0002:00001028       $unwind$_ssGetOutputPortDynamicArrayDataFcn 000000018000f028     Starling_2020_cgxe_registry.obj
+ 0002:00001030       $unwind$_ssGetInputPortDynamicArrayContainedDataFcn 000000018000f030     Starling_2020_cgxe_registry.obj
+ 0002:00001038       $unwind$_ssGetOutputPortDynamicArrayContainedDataFcn 000000018000f038     Starling_2020_cgxe_registry.obj
+ 0002:00001040       $unwind$_ssGetDynamicArrayDWorkContainedDataFcn 000000018000f040     Starling_2020_cgxe_registry.obj
+ 0002:00001048       $unwind$mdlStart           000000018000f048     Starling_2020_cgxe_registry.obj
+ 0002:00001050       $unwind$mdlInitializeConditions 000000018000f050     Starling_2020_cgxe_registry.obj
+ 0002:00001058       $unwind$mdlUpdate          000000018000f058     Starling_2020_cgxe_registry.obj
+ 0002:00001060       $unwind$mdlOutputs         000000018000f060     Starling_2020_cgxe_registry.obj
+ 0002:00001068       $unwind$mdlTerminate       000000018000f068     Starling_2020_cgxe_registry.obj
+ 0002:00001070       $unwind$cgxe_get_supported_modules 000000018000f070     Starling_2020_cgxe_registry.obj
+ 0002:00001078       $unwind$cgxe_process_get_checksums 000000018000f078     Starling_2020_cgxe_registry.obj
+ 0002:00001088       $unwind$cgxe_mex_unlock_call 000000018000f088     Starling_2020_cgxe_registry.obj
+ 0002:00001090       $unwind$cgxe_unpack_simstruct 000000018000f090     Starling_2020_cgxe_registry.obj
+ 0002:00001098       $unwind$cgxe_get_sim_state 000000018000f098     Starling_2020_cgxe_registry.obj
+ 0002:000010a0       $unwind$cgxe_set_sim_state 000000018000f0a0     Starling_2020_cgxe_registry.obj
+ 0002:000010a8       $unwind$cgxe_get_BuildInfoUpdate 000000018000f0a8     Starling_2020_cgxe_registry.obj
+ 0002:000010b8       $unwind$cgxe_get_fallback_info 000000018000f0b8     Starling_2020_cgxe_registry.obj
+ 0002:000010c8       $unwind$ProcessMexSfunctionCmdLineCall 000000018000f0c8     Starling_2020_cgxe_registry.obj
+ 0002:000010d8       $unwind$_RegNumInputPortsCB 000000018000f0d8     Starling_2020_cgxe_registry.obj
+ 0002:000010e0       $unwind$_RegNumOutputPortsCB 000000018000f0e0     Starling_2020_cgxe_registry.obj
+ 0002:000010e8       $unwind$_CreateSimStruct   000000018000f0e8     Starling_2020_cgxe_registry.obj
+ 0002:000010f0       $unwind$_ProcessMexSfunctionCmdLineCall 000000018000f0f0     Starling_2020_cgxe_registry.obj
+ 0002:00001100       $unwind$ReportIndexOutOfBoundsError 000000018000f100     Starling_2020_cgxe_registry.obj
+ 0002:00001110       $unwind$__GSHandlerCheckCommon 000000018000f110     MSVCRT:gshandler.obj
+ 0002:00001118       $unwind$__GSHandlerCheck   000000018000f118     MSVCRT:gshandler.obj
+ 0002:00001120       $xdatasym                  000000018000f120     MSVCRT:amdsecgs.obj
+ 0002:00001124       $unwind$__report_securityfailure 000000018000f124     MSVCRT:gs_report.obj
+ 0002:0000112c       $unwind$__report_securityfailureEx 000000018000f12c     MSVCRT:gs_report.obj
+ 0002:00001134       $unwind$__report_rangecheckfailure 000000018000f134     MSVCRT:gs_report.obj
+ 0002:0000113c       $unwind$__report_gsfailure 000000018000f13c     MSVCRT:gs_report.obj
+ 0002:00001144       $unwind$capture_current_context 000000018000f144     MSVCRT:gs_report.obj
+ 0002:00001150       $unwind$capture_previous_context 000000018000f150     MSVCRT:gs_report.obj
+ 0002:0000115c       $unwind$__raise_securityfailure 000000018000f15c     MSVCRT:gs_report.obj
+ 0002:00001164       $unwind$?dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z 000000018000f164     MSVCRT:dll_dllmain.obj
+ 0002:000011a0       $unwind$?fin$0@?0??dllmain_crt_process_attach@@YAHQEAUHINSTANCE__@@QEAX@Z@4HA 000000018000f1a0     MSVCRT:dll_dllmain.obj
+ 0002:000011a8       $unwind$?dllmain_crt_process_detach@@YAH_N@Z 000000018000f1a8     MSVCRT:dll_dllmain.obj
+ 0002:000011fc       $unwind$?fin$0@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000f1fc     MSVCRT:dll_dllmain.obj
+ 0002:00001204       $unwind$?fin$1@?0??dllmain_crt_process_detach@@YAH_N@Z@4HA 000000018000f204     MSVCRT:dll_dllmain.obj
+ 0002:0000120c       $unwind$?dllmain_crt_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000f20c     MSVCRT:dll_dllmain.obj
+ 0002:00001214       $unwind$?dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z 000000018000f214     MSVCRT:dll_dllmain.obj
+ 0002:0000123c       $unwind$?filt$0@?0??dllmain_dispatch@@YAHQEAUHINSTANCE__@@KQEAX@Z@4HA 000000018000f23c     MSVCRT:dll_dllmain.obj
+ 0002:00001244       $unwind$_DllMainCRTStartup 000000018000f244     MSVCRT:dll_dllmain.obj
+ 0002:00001254       $unwind$__security_init_cookie 000000018000f254     MSVCRT:gs_support.obj
+ 0002:00001260       $unwind$__get_entropy      000000018000f260     MSVCRT:gs_support.obj
+ 0002:00001268       $unwind$DllMain            000000018000f268     MSVCRT:dll_dllmain_stub.obj
+ 0002:00001270       $unwind$__scrt_initialize_default_local_stdio_options 000000018000f270     MSVCRT:default_local_stdio_options.obj
+ 0002:00001278       $unwind$atexit             000000018000f278     MSVCRT:utility.obj
+ 0002:00001280       $unwind$_onexit            000000018000f280     MSVCRT:utility.obj
+ 0002:00001288       $unwind$__scrt_is_nonwritable_in_current_image 000000018000f288     MSVCRT:utility.obj
+ 0002:000012a8       $unwind$__scrt_is_nonwritable_in_current_image$filt$0 000000018000f2a8     MSVCRT:utility.obj
+ 0002:000012b0       $unwind$__scrt_acquire_startup_lock 000000018000f2b0     MSVCRT:utility.obj
+ 0002:000012b8       $unwind$__scrt_release_startup_lock 000000018000f2b8     MSVCRT:utility.obj
+ 0002:000012c0       $unwind$__scrt_initialize_crt 000000018000f2c0     MSVCRT:utility.obj
+ 0002:000012c8       $unwind$__scrt_uninitialize_crt 000000018000f2c8     MSVCRT:utility.obj
+ 0002:000012d0       $unwind$__scrt_initialize_onexit_tables 000000018000f2d0     MSVCRT:utility.obj
+ 0002:000012d8       $unwind$__scrt_dllmain_exception_filter 000000018000f2d8     MSVCRT:utility.obj
+ 0002:000012ec       $unwind$__scrt_dllmain_before_initialize_c 000000018000f2ec     MSVCRT:utility.obj
+ 0002:000012f4       $unwind$__scrt_dllmain_after_initialize_c 000000018000f2f4     MSVCRT:utility.obj
+ 0002:000012fc       $unwind$__scrt_dllmain_uninitialize_c 000000018000f2fc     MSVCRT:utility.obj
+ 0002:00001304       $unwind$__scrt_dllmain_uninitialize_critical 000000018000f304     MSVCRT:utility.obj
+ 0002:0000130c       $unwind$__scrt_dllmain_crt_thread_attach 000000018000f30c     MSVCRT:utility.obj
+ 0002:00001314       $unwind$__scrt_dllmain_crt_thread_detach 000000018000f314     MSVCRT:utility.obj
+ 0002:0000131c       $unwind$?configure_argv@__scrt_narrow_argv_policy@@SAHXZ 000000018000f31c     MSVCRT:utility.obj
+ 0002:00001324       $unwind$__scrt_get_show_window_mode 000000018000f324     MSVCRT:utility_desktop.obj
+ 0002:0000132c       $unwind$__scrt_is_managed_app 000000018000f32c     MSVCRT:utility_desktop.obj
+ 0002:00001334       $unwind$__scrt_fastfail    000000018000f334     MSVCRT:utility_desktop.obj
+ 0002:00001344       $unwind$__scrt_unhandled_exception_filter 000000018000f344     MSVCRT:utility_desktop.obj
+ 0002:00001350       $unwind$_RTC_Initialize    000000018000f350     MSVCRT:initsect.obj
+ 0002:0000135c       $unwind$_RTC_Terminate     000000018000f35c     MSVCRT:initsect.obj
+ 0002:00001368       $unwind$__castguard_check_failure_os_handled_wrapper 000000018000f368     MSVCRT:guard_support.obj
+ 0002:00001370       $unwind$__castguard_check_failure_user_handled_wrapper 000000018000f370     MSVCRT:guard_support.obj
+ 0002:00001378       $unwind$__castguard_check_failure_os_handled 000000018000f378     MSVCRT:guard_support.obj
+ 0002:00001380       $unwind$__castguard_check_failure_user_handled 000000018000f380     MSVCRT:guard_support.obj
+ 0002:00001388       $unwind$__castguard_slow_path_check_os_handled 000000018000f388     MSVCRT:guard_support.obj
+ 0002:00001390       $unwind$__castguard_slow_path_check_user_handled 000000018000f390     MSVCRT:guard_support.obj
+ 0002:00001398       $unwind$__isa_available_init 000000018000f398     MSVCRT:cpu_disp.obj
+ 0002:000013a8       $xdatasym                  000000018000f3a8     MSVCRT:guard_dispatch.obj
+ 0002:000013b0       $xdatasym                  000000018000f3b0     MSVCRT:guard_xfg_dispatch.obj
+ 0002:000013c0       .edata                     000000018000f3c0     Starling_2020_cgxe.exp
+ 0002:000013e8       rgpv                       000000018000f3e8     Starling_2020_cgxe.exp
+ 0002:000013f0       rgszName                   000000018000f3f0     Starling_2020_cgxe.exp
+ 0002:000013f8       rgwOrd                     000000018000f3f8     Starling_2020_cgxe.exp
+ 0002:000013fc       szName                     000000018000f3fc     Starling_2020_cgxe.exp
+ 0002:00001416       $N00001                    000000018000f416     Starling_2020_cgxe.exp
+ 0002:00001422       $N00002                    000000018000f422     Starling_2020_cgxe.exp
+ 0002:000019b0       .idata$6                   000000018000f9b0     libmx:libmx.dll
+ 0002:00001a14       .idata$6                   000000018000fa14     libmex:libmex.dll
+ 0002:00001bae       .idata$6                   000000018000fbae     libemlrt:libemlrt.dll
+ 0002:00001c48       .idata$6                   000000018000fc48     libmwcgxert:libmwcgxert.dll
+ 0002:00001de4       .idata$6                   000000018000fde4     kernel32:KERNEL32.dll
+ 0002:00001e72       .idata$6                   000000018000fe72     vcruntime:VCRUNTIME140.dll
+ 0002:00001fc0       .idata$6                   000000018000ffc0     ucrt:api-ms-win-crt-heap-l1-1-0.dll
+ 0002:00001fe0       .idata$6                   000000018000ffe0     ucrt:api-ms-win-crt-string-l1-1-0.dll
+ 0002:00002002       .idata$6                   0000000180010002     ucrt:api-ms-win-crt-stdio-l1-1-0.dll
+ 0002:00002022       .idata$6                   0000000180010022     ucrt:api-ms-win-crt-runtime-l1-1-0.dll
+ 0003:00000000       $SG17643                   0000000180011000     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000008       $SG17649                   0000000180011008     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000010       $SG17644                   0000000180011010     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000078       $SG17646                   0000000180011078     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000080       $SG17647                   0000000180011080     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000100       $SG17650                   0000000180011100     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000160       $SG17652                   0000000180011160     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000170       $SG17653                   0000000180011170     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000001d0       $SG17655                   00000001800111d0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000001e0       $SG17656                   00000001800111e0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000240       $SG17670                   0000000180011240     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000250       $SG17671                   0000000180011250     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000002a0       $SG17673                   00000001800112a0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000002b0       $SG17674                   00000001800112b0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000310       $SG18027                   0000000180011310     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000320       $SG18028                   0000000180011320     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000338       $SG18029                   0000000180011338     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000348       $SG18073                   0000000180011348     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000358       $SG18074                   0000000180011358     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000370       $SG18075                   0000000180011370     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000380       emlrtRSI                   0000000180011380     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000398       b_emlrtRSI                 0000000180011398     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000003b0       c_emlrtRSI                 00000001800113b0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000003c8       d_emlrtRSI                 00000001800113c8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000003e0       e_emlrtRSI                 00000001800113e0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000003f8       f_emlrtRSI                 00000001800113f8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000410       g_emlrtRSI                 0000000180011410     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000428       h_emlrtRSI                 0000000180011428     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000440       i_emlrtRSI                 0000000180011440     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000458       j_emlrtRSI                 0000000180011458     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000470       emlrtMCI                   0000000180011470     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000488       ?b_u@?1??SystemCore_setup@@9@9 0000000180011488     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000004bc       ?d_u@?1??SystemCore_setup@@9@9 00000001800114bc     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000004c8       ?b_u@?1??SystemCore_checkTunablePropChange@@9@9 00000001800114c8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000004f8       ?c_u@?1??mw__internal__call__reset@@9@9 00000001800114f8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000528       ?d_u@?1??mw__internal__call__reset@@9@9 0000000180011528     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000554       ?f_u@?1??mw__internal__call__reset@@9@9 0000000180011554     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000560       ?b_u@?1??mw__internal__call__step@@9@9 0000000180011560     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000590       ?d_u@?1??mw__internal__call__step@@9@9 0000000180011590     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000598       ?sv@?1??emlrt_marshallOut@@9@9 0000000180011598     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000005b0       $SG18030                   00000001800115b0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000005c0       $SG18031                   00000001800115c0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000005d8       $SG18032                   00000001800115d8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000005e8       $SG18045                   00000001800115e8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000005f0       $SG18046                   00000001800115f0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000005f8       $SG18047                   00000001800115f8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000610       $SG18048                   0000000180011610     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000628       ?fieldNames@?1??c_emlrt_marshallIn@@9@9 0000000180011628     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000640       $SG18076                   0000000180011640     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000650       $SG18077                   0000000180011650     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000660       $SG18078                   0000000180011660     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000678       $SG18079                   0000000180011678     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000690       $SG18080                   0000000180011690     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000006a0       $SG18081                   00000001800116a0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000006b0       $SG18120                   00000001800116b0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000006b8       $SG18128                   00000001800116b8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000006c4       $SG18137                   00000001800116c4     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000006d0       $SG18145                   00000001800116d0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000006d8       $SG18156                   00000001800116d8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000006e0       $SG18166                   00000001800116e0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000006e8       $SG18177                   00000001800116e8     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:000006f0       $SG18271                   00000001800116f0     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000700       $SG18280                   0000000180011700     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000710       $SG18282                   0000000180011710     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000728       $SG18283                   0000000180011728     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000738       $SG18284                   0000000180011738     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00000758       $SG17225                   0000000180011758     Starling_2020_cgxe_registry.obj
+ 0003:00000788       $SG17229                   0000000180011788     Starling_2020_cgxe_registry.obj
+ 0003:000007c8       $SG17234                   00000001800117c8     Starling_2020_cgxe_registry.obj
+ 0003:00000800       $SG17239                   0000000180011800     Starling_2020_cgxe_registry.obj
+ 0003:00000838       $SG17243                   0000000180011838     Starling_2020_cgxe_registry.obj
+ 0003:00000870       $SG17280                   0000000180011870     Starling_2020_cgxe_registry.obj
+ 0003:00000878       $SG17282                   0000000180011878     Starling_2020_cgxe_registry.obj
+ 0003:00000880       $SG17284                   0000000180011880     Starling_2020_cgxe_registry.obj
+ 0003:0000088c       $SG17286                   000000018001188c     Starling_2020_cgxe_registry.obj
+ 0003:00000898       $SG17288                   0000000180011898     Starling_2020_cgxe_registry.obj
+ 0003:000008a0       $SG17289                   00000001800118a0     Starling_2020_cgxe_registry.obj
+ 0003:000008a8       $SG17290                   00000001800118a8     Starling_2020_cgxe_registry.obj
+ 0003:000008b0       $SG17291                   00000001800118b0     Starling_2020_cgxe_registry.obj
+ 0003:000008bc       $SG17292                   00000001800118bc     Starling_2020_cgxe_registry.obj
+ 0003:000008c8       $SG17293                   00000001800118c8     Starling_2020_cgxe_registry.obj
+ 0003:000008d0       $SG17329                   00000001800118d0     Starling_2020_cgxe_registry.obj
+ 0003:00000900       $SG17340                   0000000180011900     Starling_2020_cgxe_registry.obj
+ 0003:00000930       $SG17354                   0000000180011930     Starling_2020_cgxe_registry.obj
+ 0003:00000948       $SG17368                   0000000180011948     Starling_2020_cgxe_registry.obj
+ 0003:00000960       $SG17382                   0000000180011960     Starling_2020_cgxe_registry.obj
+ 0003:00000970       $SG17384                   0000000180011970     Starling_2020_cgxe_registry.obj
+ 0003:00000980       $SG17386                   0000000180011980     Starling_2020_cgxe_registry.obj
+ 0003:00000990       $SG17388                   0000000180011990     Starling_2020_cgxe_registry.obj
+ 0003:000009a0       $SG17390                   00000001800119a0     Starling_2020_cgxe_registry.obj
+ 0003:000009b8       $SG17392                   00000001800119b8     Starling_2020_cgxe_registry.obj
+ 0003:000009d0       $SG17403                   00000001800119d0     Starling_2020_cgxe_registry.obj
+ 0003:000009f8       _sfcnName                  00000001800119f8     Starling_2020_cgxe_registry.obj
+ 0003:00000a30       $SG17418                   0000000180011a30     Starling_2020_cgxe_registry.obj
+ 0003:00000ab0       $SG17422                   0000000180011ab0     Starling_2020_cgxe_registry.obj
+ 0003:00000b28       $SG17727                   0000000180011b28     Starling_2020_cgxe_registry.obj
+ 0003:00000b40       $SG17728                   0000000180011b40     Starling_2020_cgxe_registry.obj
+ 0003:00000b58       $SG17740                   0000000180011b58     Starling_2020_cgxe_registry.obj
+ 0003:00000b68       $SG17876                   0000000180011b68     Starling_2020_cgxe_registry.obj
+ 0003:00000ba8       $SG17877                   0000000180011ba8     Starling_2020_cgxe_registry.obj
+ 0003:00000bb8       $SG17878                   0000000180011bb8     Starling_2020_cgxe_registry.obj
+ 0003:00000bc0       $SG17882                   0000000180011bc0     Starling_2020_cgxe_registry.obj
+ 0003:00000c08       $SG17883                   0000000180011c08     Starling_2020_cgxe_registry.obj
+ 0003:00000c18       $SG17884                   0000000180011c18     Starling_2020_cgxe_registry.obj
+ 0003:00000c20       $SG17885                   0000000180011c20     Starling_2020_cgxe_registry.obj
+ 0003:00000c78       $SG17886                   0000000180011c78     Starling_2020_cgxe_registry.obj
+ 0003:00000c88       $SG17887                   0000000180011c88     Starling_2020_cgxe_registry.obj
+ 0003:00000c90       $SG17907                   0000000180011c90     Starling_2020_cgxe_registry.obj
+ 0003:00000cd0       $SG17908                   0000000180011cd0     Starling_2020_cgxe_registry.obj
+ 0003:00000ce0       $SG17909                   0000000180011ce0     Starling_2020_cgxe_registry.obj
+ 0003:00000cf0       $SG17913                   0000000180011cf0     Starling_2020_cgxe_registry.obj
+ 0003:00000d38       $SG17914                   0000000180011d38     Starling_2020_cgxe_registry.obj
+ 0003:00000d48       $SG17915                   0000000180011d48     Starling_2020_cgxe_registry.obj
+ 0003:00000d50       $SG17916                   0000000180011d50     Starling_2020_cgxe_registry.obj
+ 0003:00000da8       $SG17917                   0000000180011da8     Starling_2020_cgxe_registry.obj
+ 0003:00000db8       $SG17918                   0000000180011db8     Starling_2020_cgxe_registry.obj
+ 0003:00000dc0       $SG17937                   0000000180011dc0     Starling_2020_cgxe_registry.obj
+ 0003:00000e10       $SG17938                   0000000180011e10     Starling_2020_cgxe_registry.obj
+ 0003:00000e20       $SG17939                   0000000180011e20     Starling_2020_cgxe_registry.obj
+ 0003:00000e30       $SG17948                   0000000180011e30     Starling_2020_cgxe_registry.obj
+ 0003:00000e90       $SG17949                   0000000180011e90     Starling_2020_cgxe_registry.obj
+ 0003:00000e98       $SG17950                   0000000180011e98     Starling_2020_cgxe_registry.obj
+ 0003:00000ea0       $SG17959                   0000000180011ea0     Starling_2020_cgxe_registry.obj
+ 0003:00000f00       $SG17960                   0000000180011f00     Starling_2020_cgxe_registry.obj
+ 0003:00000f08       $SG17961                   0000000180011f08     Starling_2020_cgxe_registry.obj
+ 0003:00000f10       $SG18267                   0000000180011f10     Starling_2020_cgxe_registry.obj
+ 0003:00000f90       $SG18270                   0000000180011f90     Starling_2020_cgxe_registry.obj
+ 0003:00001010       $SG18275                   0000000180012010     Starling_2020_cgxe_registry.obj
+ 0003:00001090       $SG18283                   0000000180012090     Starling_2020_cgxe_registry.obj
+ 0003:00001100       $SG18556                   0000000180012100     Starling_2020_cgxe_registry.obj
+ 0003:00001180       $SG18561                   0000000180012180     Starling_2020_cgxe_registry.obj
+ 0003:000011f8       $SG18885                   00000001800121f8     Starling_2020_cgxe_registry.obj
+ 0003:00001210       $SG18898                   0000000180012210     Starling_2020_cgxe_registry.obj
+ 0003:00001288       $SG18901                   0000000180012288     Starling_2020_cgxe_registry.obj
+ 0003:0000128c       $SG18953                   000000018001228c     Starling_2020_cgxe_registry.obj
+ 0003:00001294       $SG18954                   0000000180012294     Starling_2020_cgxe_registry.obj
+ 0003:0000129c       $SG18955                   000000018001229c     Starling_2020_cgxe_registry.obj
+ 0003:000012b0       $SG18956                   00000001800122b0     Starling_2020_cgxe_registry.obj
+ 0003:00001330       $SG18958                   0000000180012330     Starling_2020_cgxe_registry.obj
+ 0003:000013ac       $SG18961                   00000001800123ac     Starling_2020_cgxe_registry.obj
+ 0003:000013b4       $SG18964                   00000001800123b4     Starling_2020_cgxe_registry.obj
+ 0003:000013bc       $SG18967                   00000001800123bc     Starling_2020_cgxe_registry.obj
+ 0003:000013d0       $SG18968                   00000001800123d0     Starling_2020_cgxe_registry.obj
+ 0003:00001450       $SG18969                   0000000180012450     Starling_2020_cgxe_registry.obj
+ 0003:00001460       $SG18971                   0000000180012460     Starling_2020_cgxe_registry.obj
+ 0003:0000146c       $SG18973                   000000018001246c     Starling_2020_cgxe_registry.obj
+ 0003:00001474       $SG18975                   0000000180012474     Starling_2020_cgxe_registry.obj
+ 0003:00001480       $SG18977                   0000000180012480     Starling_2020_cgxe_registry.obj
+ 0003:0000148c       $SG18979                   000000018001248c     Starling_2020_cgxe_registry.obj
+ 0003:00001490       $SG18982                   0000000180012490     Starling_2020_cgxe_registry.obj
+ 0003:00001578       $SG19092                   0000000180012578     Starling_2020_cgxe_registry.obj
+ 0003:000015a8       $SG19093                   00000001800125a8     Starling_2020_cgxe_registry.obj
+ 0003:000015b8       $SG19094                   00000001800125b8     Starling_2020_cgxe_registry.obj
+ 0003:000015c0       $SG19096                   00000001800125c0     Starling_2020_cgxe_registry.obj
+ 0003:000015f8       $SG19097                   00000001800125f8     Starling_2020_cgxe_registry.obj
+ 0003:00001608       $SG19098                   0000000180012608     Starling_2020_cgxe_registry.obj
+ 0003:00001610       $SG19101                   0000000180012610     Starling_2020_cgxe_registry.obj
+ 0003:00001648       $SG19102                   0000000180012648     Starling_2020_cgxe_registry.obj
+ 0003:00001658       $SG19103                   0000000180012658     Starling_2020_cgxe_registry.obj
+ 0003:00001660       $SG19105                   0000000180012660     Starling_2020_cgxe_registry.obj
+ 0003:00001698       $SG19106                   0000000180012698     Starling_2020_cgxe_registry.obj
+ 0003:000016a8       $SG19107                   00000001800126a8     Starling_2020_cgxe_registry.obj
+ 0003:000016b0       $SG19109                   00000001800126b0     Starling_2020_cgxe_registry.obj
+ 0003:000016e8       $SG19110                   00000001800126e8     Starling_2020_cgxe_registry.obj
+ 0003:000016f8       $SG19111                   00000001800126f8     Starling_2020_cgxe_registry.obj
+ 0003:00001700       $SG19114                   0000000180012700     Starling_2020_cgxe_registry.obj
+ 0003:00001718       $SG19116                   0000000180012718     Starling_2020_cgxe_registry.obj
+ 0003:00001730       $SG19117                   0000000180012730     Starling_2020_cgxe_registry.obj
+ 0003:00001768       $SG19118                   0000000180012768     Starling_2020_cgxe_registry.obj
+ 0003:00001778       $SG19119                   0000000180012778     Starling_2020_cgxe_registry.obj
+ 0003:00001780       $SG19250                   0000000180012780     Starling_2020_cgxe_registry.obj
+ 0003:000017a0       $SG19251                   00000001800127a0     Starling_2020_cgxe_registry.obj
+ 0003:00001830       $SG19257                   0000000180012830     Starling_2020_cgxe_registry.obj
+ 0003:00001850       $SG19258                   0000000180012850     Starling_2020_cgxe_registry.obj
+ 0003:000018e0       $SG19264                   00000001800128e0     Starling_2020_cgxe_registry.obj
+ 0003:00001900       $SG19265                   0000000180012900     Starling_2020_cgxe_registry.obj
+ 0003:00001990       $SG19271                   0000000180012990     Starling_2020_cgxe_registry.obj
+ 0003:000019b0       $SG19272                   00000001800129b0     Starling_2020_cgxe_registry.obj
+ 0003:00001a40       $SG19278                   0000000180012a40     Starling_2020_cgxe_registry.obj
+ 0003:00001a60       $SG19279                   0000000180012a60     Starling_2020_cgxe_registry.obj
+ 0003:00001af0       $SG19283                   0000000180012af0     Starling_2020_cgxe_registry.obj
+ 0003:00001b10       $SG19284                   0000000180012b10     Starling_2020_cgxe_registry.obj
+ 0003:00001ba0       $SG19288                   0000000180012ba0     Starling_2020_cgxe_registry.obj
+ 0003:00001bd0       $SG19289                   0000000180012bd0     Starling_2020_cgxe_registry.obj
+ 0003:00001c60       $SG19293                   0000000180012c60     Starling_2020_cgxe_registry.obj
+ 0003:00001c90       $SG19294                   0000000180012c90     Starling_2020_cgxe_registry.obj
+ 0003:00001d20       $SG19298                   0000000180012d20     Starling_2020_cgxe_registry.obj
+ 0003:00001d40       $SG19299                   0000000180012d40     Starling_2020_cgxe_registry.obj
+ 0003:00001dd0       $SG19303                   0000000180012dd0     Starling_2020_cgxe_registry.obj
+ 0003:00001df0       $SG19304                   0000000180012df0     Starling_2020_cgxe_registry.obj
+ 0003:00001e80       $SG19308                   0000000180012e80     Starling_2020_cgxe_registry.obj
+ 0003:00001ea0       $SG19309                   0000000180012ea0     Starling_2020_cgxe_registry.obj
+ 0003:00001f30       $SG19313                   0000000180012f30     Starling_2020_cgxe_registry.obj
+ 0003:00001f50       $SG19314                   0000000180012f50     Starling_2020_cgxe_registry.obj
+ 0003:00001fe0       $SG19318                   0000000180012fe0     Starling_2020_cgxe_registry.obj
+ 0003:00002000       $SG19319                   0000000180013000     Starling_2020_cgxe_registry.obj
+ 0003:00002090       $SG19323                   0000000180013090     Starling_2020_cgxe_registry.obj
+ 0003:000020b0       $SG19324                   00000001800130b0     Starling_2020_cgxe_registry.obj
+ 0003:00002140       $SG19328                   0000000180013140     Starling_2020_cgxe_registry.obj
+ 0003:00002160       $SG19329                   0000000180013160     Starling_2020_cgxe_registry.obj
+ 0003:000021f0       $SG19333                   00000001800131f0     Starling_2020_cgxe_registry.obj
+ 0003:00002210       $SG19334                   0000000180013210     Starling_2020_cgxe_registry.obj
+ 0003:000022a0       $SG19338                   00000001800132a0     Starling_2020_cgxe_registry.obj
+ 0003:000022c0       $SG19339                   00000001800132c0     Starling_2020_cgxe_registry.obj
+ 0003:00002350       $SG19344                   0000000180013350     Starling_2020_cgxe_registry.obj
+ 0003:00002370       $SG19345                   0000000180013370     Starling_2020_cgxe_registry.obj
+ 0003:00002400       $SG19350                   0000000180013400     Starling_2020_cgxe_registry.obj
+ 0003:00002420       $SG19351                   0000000180013420     Starling_2020_cgxe_registry.obj
+ 0003:000024b0       $SG19355                   00000001800134b0     Starling_2020_cgxe_registry.obj
+ 0003:000024c0       $SG19356                   00000001800134c0     Starling_2020_cgxe_registry.obj
+ 0003:00002550       $SG19360                   0000000180013550     Starling_2020_cgxe_registry.obj
+ 0003:00002570       $SG19361                   0000000180013570     Starling_2020_cgxe_registry.obj
+ 0003:00002600       $SG19369                   0000000180013600     Starling_2020_cgxe_registry.obj
+ 0003:00002610       $SG19370                   0000000180013610     Starling_2020_cgxe_registry.obj
+ 0003:000026a0       $SG19374                   00000001800136a0     Starling_2020_cgxe_registry.obj
+ 0003:00002720       $SG19376                   0000000180013720     Starling_2020_cgxe_registry.obj
+ 0003:000027a0       $SG19380                   00000001800137a0     Starling_2020_cgxe_registry.obj
+ 0003:00002820       $SG19403                   0000000180013820     Starling_2020_cgxe_registry.obj
+ 0003:00002938       $SG19411                   0000000180013938     Starling_2020_cgxe_registry.obj
+ 0003:00002948       $SG19418                   0000000180013948     Starling_2020_cgxe_registry.obj
+ 0003:00002958       $SG19426                   0000000180013958     Starling_2020_cgxe_registry.obj
+ 0003:00002968       $SG19433                   0000000180013968     Starling_2020_cgxe_registry.obj
+ 0003:00002978       $SG19441                   0000000180013978     Starling_2020_cgxe_registry.obj
+ 0003:00002988       $SG19448                   0000000180013988     Starling_2020_cgxe_registry.obj
+ 0003:00002998       $SG19454                   0000000180013998     Starling_2020_cgxe_registry.obj
+ 0003:000029b8       $SG19464                   00000001800139b8     Starling_2020_cgxe_registry.obj
+ 0003:000029e8       $SG19465                   00000001800139e8     Starling_2020_cgxe_registry.obj
+ 0003:000029f0       $SG19466                   00000001800139f0     Starling_2020_cgxe_registry.obj
+ 0003:000029f8       $SG19476                   00000001800139f8     Starling_2020_cgxe_registry.obj
+ 0003:00002a30       $SG19477                   0000000180013a30     Starling_2020_cgxe_registry.obj
+ 0003:00002a38       $SG19478                   0000000180013a38     Starling_2020_cgxe_registry.obj
+ 0003:00002a80       $SG17658                   0000000180013a80     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00002a81       $SG17659                   0000000180013a81     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00002a82       $SG17661                   0000000180013a82     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00002a83       $SG17662                   0000000180013a83     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00002a84       $SG17664                   0000000180013a84     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00002a85       $SG17665                   0000000180013a85     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00002a86       $SG17667                   0000000180013a86     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00002a87       $SG17668                   0000000180013a87     m_oWimVkY7aqghsjjpPwpaX.obj
+ 0003:00002a88       $SG18949                   0000000180013a88     Starling_2020_cgxe_registry.obj
+ 0003:00002a8a       ?warningGuard@?1??ssGetRootSS@@9@9 0000000180013a8a     Starling_2020_cgxe_registry.obj
+ 0003:00002a8b       ?warningGuard@?1??ssGetParentSS@@9@9 0000000180013a8b     Starling_2020_cgxe_registry.obj
+ 0003:00002a90       GS_ExceptionRecord         0000000180013a90     MSVCRT:gs_report.obj
+ 0003:00002b30       GS_ContextRecord           0000000180013b30     MSVCRT:gs_report.obj
+ 0003:00003000       ?__proc_attached@@3HA      0000000180014000     MSVCRT:dll_dllmain.obj
+ 0003:00003040       ?is_initialized_as_dll@@3_NA 0000000180014040     MSVCRT:utility.obj
+ 0003:00003041       ?module_local_atexit_table_initialized@@3_NA 0000000180014041     MSVCRT:utility.obj
+ 0003:00003048       ?module_local_atexit_table@@3U_onexit_table_t@@A 0000000180014048     MSVCRT:utility.obj
+ 0003:00003060       ?module_local_at_quick_exit_table@@3U_onexit_table_t@@A 0000000180014060     MSVCRT:utility.obj
